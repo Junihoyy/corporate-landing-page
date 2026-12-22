@@ -9,9 +9,15 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@hookform/resolvers": "^7.0.22",
+    "lucide-react": "^1.94.0",
+    "motion": "^15.0.3",
     "next": "16.5.3",
     "react": "19.3.1",
-    "react-dom": "19.3.1"
+    "react-dom": "19.3.1",
+    "react-hook-form": "^7.93.0",
+    "resend": "^6.48.0",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@tailwindcss/turbopack": "4.3.3",
@@ -23,4 +29,5 @@
     "tailwindcss": "4.3.3",
     "typescript": "^5"
   }
+  
 }

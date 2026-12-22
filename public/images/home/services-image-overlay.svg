@@ -1,0 +1,9 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="300" height="200" viewBox="0 0 300 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path id="Subtract" d="M300 200H103.722C103.903 198.358 104 196.69 104 195C104 170.147 83.8528 150 59 150C34.1472 150 14 170.147 14 195C14 196.69 14.0968 198.358 14.2783 200H0V62.3105L94.5527 0H300V200Z" fill="url(#paint0_linear_13_1357)"/>
+<defs>
+<linearGradient id="paint0_linear_13_1357" x1="150" y1="0" x2="150" y2="200" gradientUnits="userSpaceOnUse">
+<stop stop-color="#D9D9D9" stop-opacity="0"/>
+<stop offset="1" stop-color="#537895"/>
+</linearGradient>
+</defs>
+</svg>
