@@ -1,36 +1,84 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Corporate Landing Page
 
-## Getting Started
+Website profil perusahaan untuk **CV. Multikon Erindotama**, penyedia peralatan dan layanan dapur komersial. Proyek ini dibuat dengan Next.js dan dapat dijadikan titik awal untuk website profil bisnis lain. Sesuaikan konten, identitas merek, dan gambar sebelum menggunakannya untuk perusahaan Anda.
 
-First, run the development server:
+## Fitur
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+- Halaman Home, About, Services, dan Projects.
+- Tampilan responsif untuk desktop dan perangkat seluler.
+- Animasi antarmuka dan optimasi gambar.
+- Komponen formulir kontak dan newsletter, dengan handler email berbasis Resend.
+
+## Teknologi
+
+- Next.js 16 dan React 19
+- TypeScript
+- Tailwind CSS 4
+- Motion
+- Resend untuk pengiriman email formulir
+
+## Persyaratan
+
+- Node.js 20.9 atau lebih baru
+- npm
+
+## Menjalankan secara lokal
+
+1. Clone repository dan masuk ke direktori proyek:
+
+   ```bash
+   git clone https://github.com/Junihoyy/corporate-landing-page.git
+   cd corporate-landing-page
+   ```
+
+2. Pasang dependencies:
+
+   ```bash
+   npm install
+   ```
+
+3. Jalankan server pengembangan:
+
+   ```bash
+   npm run dev
+   ```
+
+4. Buka [http://localhost:3000](http://localhost:3000).
+
+## Konfigurasi email
+
+Untuk mengaktifkan pengiriman formulir melalui Resend, buat file `.env.local` di root proyek:
+
+```env
+RESEND_API_KEY=re_xxxxxxxxx
+CONTACT_TO_EMAIL=alamat-penerima@example.com
+MAIL_FROM="Nama Website <no-reply@domain-anda.com>"
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+`MAIL_FROM` bersifat opsional. Untuk mengirim email dari domain sendiri, verifikasi domain tersebut di Resend. Jangan pernah mengunggah `.env.local` atau membagikan API key; file environment sudah dikecualikan dari Git.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Catatan: handler saat ini berada di `src/api/contact/route.ts` dan `src/api/newsletter/route.ts`. Next.js App Router hanya mendaftarkan Route Handler di dalam `src/app/api/`; pindahkan handler ke `src/app/api/contact/route.ts` dan `src/app/api/newsletter/route.ts` agar endpoint formulir aktif.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Saat ini formulir newsletter mengirim pemberitahuan email ke alamat penerima, belum menyimpan pelanggan ke mailing list.
 
-## Learn More
+## Perintah yang tersedia
 
-To learn more about Next.js, take a look at the following resources:
+| Perintah | Fungsi |
+| --- | --- |
+| `npm run dev` | Menjalankan server pengembangan |
+| `npm run lint` | Menjalankan ESLint |
+| `npm run build` | Membuat build produksi |
+| `npm run start` | Menjalankan build produksi |
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Kontribusi
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Kontribusi, laporan bug, dan saran pengembangan sangat dipersilakan. Silakan buat fork, kerjakan perubahan pada branch terpisah, lalu ajukan pull request. Sebelum mengajukan perubahan, jalankan:
 
-## Deploy on Vercel
+```bash
+npm run lint
+npm run build
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Lisensi
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Repository ini belum menyertakan file `LICENSE`. Tanpa lisensi, publikasi di GitHub tidak otomatis memberi izin kepada orang lain untuk menggunakan, mengubah, atau mendistribusikan kode ini. Tambahkan lisensi open source pilihan Anda sebelum mengizinkan penggunaan ulang.
