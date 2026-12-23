@@ -1,122 +1,114 @@
-import Image from "next/image";
-import Link from "next/link";
+"use client";
 
-interface CapabilityItem {
+import { motion, useReducedMotion, type Variants } from "motion/react";
+import { ClipboardList, Headset, Wrench, type LucideIcon } from "lucide-react";
+import ArrowLink from "@/components/ui/ArrowLink";
+
+const EASE: [number, number, number, number] = [0.22, 1, 0.36, 1];
+const VIEWPORT = { once: true, margin: "0px 0px -80px 0px" };
+
+interface Capability {
   title: string;
   description: string;
-  icon: string;
-  iconAlt: string;
+  icon: LucideIcon;
 }
 
-const CAPABILITIES: CapabilityItem[] = [
+const CAPABILITIES: Capability[] = [
   {
-    title: "Project Consultation",
+    title: "Project consultation",
     description:
       "We plan the layout, equipment capacity, and kitchen workflow around your operation.",
-    icon: "/images/home/why-choose-icon-custom.svg",
-    iconAlt: "Custom project consultation icon",
+    icon: ClipboardList,
   },
   {
-    title: "Precision Installation",
+    title: "Installation and testing",
     description:
-      "Certified technicians set up, test, and optimize every unit before handover.",
-    icon: "/images/home/why-choose-icon-working.svg",
-    iconAlt: "Professional installation icon",
+      "Our technicians set up and test every unit before handover.",
+    icon: Wrench,
   },
   {
-    title: "Ongoing Support",
+    title: "Ongoing support",
     description:
-      "Maintenance and responsive service keep your commercial kitchen ready every day.",
-    icon: "/images/home/why-choose-icon-full-services.svg",
-    iconAlt: "Full support service icon",
+      "Maintenance and a responsive service line keep your kitchen ready every day.",
+    icon: Headset,
   },
 ];
 
 export default function ProjectCapabilitiesSection() {
+  const reduce = useReducedMotion() ?? false;
+
+  const container: Variants = {
+    hidden: {},
+    show: { transition: { staggerChildren: 0.1 } },
+  };
+  const item: Variants = reduce
+    ? { hidden: {}, show: {} }
+    : {
+        hidden: { opacity: 0, y: 20 },
+        show: { opacity: 1, y: 0, transition: { duration: 0.6, ease: EASE } },
+      };
+
   return (
     <section
       aria-labelledby="project-capabilities-heading"
-      className="w-full bg-[#f3f3f3] py-14 sm:py-20 lg:py-0"
+      className="w-full bg-[#f5f5f5] py-16 sm:py-20 lg:py-[96px]"
     >
-      <div className="mx-auto grid w-full max-w-[1440px] grid-cols-1 gap-10 px-6 sm:px-12 lg:min-h-[625px] lg:grid-cols-[minmax(0,515px)_minmax(0,1fr)] lg:items-center lg:gap-[100px] lg:px-[70px] lg:py-[84px]">
+      <motion.div
+        variants={container}
+        initial="hidden"
+        whileInView="show"
+        viewport={VIEWPORT}
+        className="mx-auto grid w-full max-w-[1440px] gap-10 px-6 sm:px-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)] lg:items-center lg:gap-16 lg:px-[70px]"
+      >
         <div>
-          <div className="flex items-center gap-[12px]">
-            <Image
-              src="/images/home/why-choose-eyebrow-line.svg"
-              alt=""
-              width={31}
-              height={2}
-              aria-hidden="true"
-              className="h-[2px] w-[31px]"
-            />
-            <span className="font-inter text-base font-semibold leading-normal text-[#537895] sm:text-[20px]">
-              Start Your Project
-            </span>
-          </div>
-          <h2
+          <motion.p
+            variants={item}
+            className="flex items-center gap-3 font-inter text-base font-semibold text-[#537895] sm:text-[20px]"
+          >
+            <span aria-hidden="true" className="h-[2px] w-8 bg-[#f4a261]" />
+            Start Your Project
+          </motion.p>
+          <motion.h2
+            variants={item}
             id="project-capabilities-heading"
-            className="mt-[2px] font-poppins text-[32px] font-bold leading-[1.25] text-[#537895] sm:text-[40px] lg:text-[48px] lg:leading-[59px]"
+            className="mt-2 font-poppins text-[30px] font-bold leading-[1.2] text-[#537895] sm:text-[38px] lg:text-[44px]"
           >
-            A kitchen designed to <span className="text-[#f4a261]">perform.</span>
-          </h2>
-          <p className="mt-5 max-w-[475px] font-poppins text-[16px] leading-[28px] text-[#6c757d]">
-            Share your plans with our team. We turn operational requirements into
-            kitchen spaces that are safe, practical, and built to last.
-          </p>
-          <Link
-            href="/contact"
-            className="group mt-8 inline-flex h-[50px] w-[220px] items-center justify-between rounded-[24px] bg-[#dee4ed] pr-[6px] transition-colors hover:bg-[#d2dbe7] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#537895]"
+            Planning a kitchen project?
+          </motion.h2>
+          <motion.p
+            variants={item}
+            className="mt-4 max-w-[480px] font-poppins text-[15px] leading-7 text-[#3f4f5d] sm:text-base sm:leading-8"
           >
-            <span className="inline-flex h-[50px] w-[160px] items-center justify-center rounded-[24px] bg-[#537895] px-[10px] font-montserrat text-[18px] font-semibold text-white transition-colors group-hover:bg-[#466883]">
-              Contact Us
-            </span>
-            <Image
-              src="/images/home/button-arrow-circle.svg"
-              alt=""
-              width={42}
-              height={42}
-              aria-hidden="true"
-              className="size-[42px] transition-transform group-hover:translate-x-0.5"
-            />
-          </Link>
+            Share your plans with our team. We turn your requirements into a
+            kitchen that is practical, safe, and built to last.
+          </motion.p>
+          <motion.div variants={item} className="mt-8">
+            <ArrowLink href="/#contact">Contact us</ArrowLink>
+          </motion.div>
         </div>
 
-        <div className="overflow-hidden rounded-[24px] bg-[#537895] px-6 py-7 sm:px-10 lg:px-[41px] lg:py-[38px]">
-          {CAPABILITIES.map((capability, index) => (
-            <div key={capability.title}>
-              <div className="flex items-start gap-5 sm:gap-[28px]">
-                <div className="flex size-[60px] shrink-0 items-center justify-center sm:size-[76px]">
-                  <Image
-                    src={capability.icon}
-                    alt={capability.iconAlt}
-                    width={76}
-                    height={76}
-                    className="h-auto max-h-full w-auto max-w-full object-contain"
-                  />
-                </div>
-                <div>
-                  <h3 className="font-poppins text-[20px] font-bold leading-normal text-white sm:text-[24px]">
-                    {capability.title}
-                  </h3>
-                  <p className="mt-1 font-poppins text-[14px] leading-normal text-white/95 sm:text-[15px]">
-                    {capability.description}
-                  </p>
-                </div>
+        <ul className="divide-y divide-white/25 rounded-2xl bg-[#537895] px-6 py-2 text-white sm:px-8">
+          {CAPABILITIES.map(({ title, description, icon: Icon }) => (
+            <motion.li
+              key={title}
+              variants={item}
+              className="flex items-start gap-5 py-6"
+            >
+              <span className="grid size-12 shrink-0 place-items-center rounded-xl bg-white/15">
+                <Icon className="size-6" aria-hidden="true" />
+              </span>
+              <div>
+                <h3 className="font-poppins text-[20px] font-bold leading-snug sm:text-[22px]">
+                  {title}
+                </h3>
+                <p className="mt-1 font-poppins text-[15px] leading-7 text-white">
+                  {description}
+                </p>
               </div>
-              {index < CAPABILITIES.length - 1 && (
-                <Image
-                  src="/images/home/why-choose-divider.svg"
-                  alt=""
-                  width={544}
-                  height={1}
-                  aria-hidden="true"
-                  className="my-6 h-px w-full object-cover"
-                />
-              )}
-            </div>
+            </motion.li>
           ))}
-        </div>
-      </div>
+        </ul>
+      </motion.div>
     </section>
   );
 }
