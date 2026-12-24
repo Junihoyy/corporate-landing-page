@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { type FormEvent, useState } from "react";
+import { startTransition, type FormEvent, useEffect, useState } from "react";
 import { ArrowRight, ArrowUp, Mail, MapPin, Phone, Smartphone } from "lucide-react";
 import { newsletterSchema } from "@/lib/validations";
 
@@ -41,6 +41,13 @@ export default function Footer() {
   const [email, setEmail] = useState("");
   const [status, setStatus] = useState<Status>("idle");
   const [message, setMessage] = useState("");
+  const [currentYear, setCurrentYear] = useState<number | null>(null);
+
+  useEffect(() => {
+    startTransition(() => {
+      setCurrentYear(new Date().getFullYear());
+    });
+  }, []);
 
   async function handleSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -243,7 +250,7 @@ export default function Footer() {
       <div className="bg-[#2f4d68]">
         <div className="mx-auto flex w-full max-w-[1440px] flex-col items-center justify-between gap-3 px-6 py-5 text-center font-poppins text-[13px] sm:px-12 lg:flex-row lg:px-[70px] lg:text-left">
           <p>
-            &copy; <span suppressHydrationWarning>{new Date().getFullYear()}</span> CV.{" "}
+            &copy; <span>{currentYear ?? ""}</span> CV.{" "}
             {COMPANY_NAME}. All rights reserved.
           </p>
           <div className="flex flex-wrap items-center justify-center gap-4">
