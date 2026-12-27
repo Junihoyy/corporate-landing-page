@@ -3,6 +3,7 @@ import TopBar from "@/components/home/TopBar";
 import Navbar from "@/components/home/Navbar";
 import ShopHeroBanner from "@/components/shop/ShopHeroBanner";
 import ProductCatalog from "@/components/shop/ProductCatalog";
+import ShopGuide from "@/components/shop/ShopGuide";
 import NewsletterSection from "@/components/home/NewsletterSection";
 import Footer from "@/components/home/Footer";
 
@@ -20,6 +21,7 @@ export default function ShopPage() {
       <main className="flex-1">
         <ShopHeroBanner />
         <ProductCatalog />
+        <ShopGuide />
         <NewsletterSection />
       </main>
       <Footer />
