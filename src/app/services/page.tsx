@@ -1,28 +1,22 @@
 import type { Metadata } from "next";
-import TopBar from "@/components/home/TopBar";
-import Navbar from "@/components/home/Navbar";
 import ServicesHeroBanner from "@/components/services/ServicesHeroBanner";
 import ServicesListSection from "@/components/services/ServicesListSection";
-import NewsletterSection from "@/components/home/NewsletterSection";
-import Footer from "@/components/home/Footer";
+import IndustriesServed from "@/components/services/IndustriesServed";
+import FaqSection from "@/components/shared/FaqSection";
 
 export const metadata: Metadata = {
-  title: "Services | CV. Multikon Erindotama",
+  title: "Services | Multikon Erindotama",
   description:
-    "Explore CV. Multikon Erindotama commercial kitchen services including professional installation, setup, safety compliance, and technical support.",
+    "Consultation, equipment supply, custom fabrication, installation, delivery, and maintenance for your kitchen.",
 };
 
 export default function ServicesPage() {
   return (
     <>
-      <TopBar />
-      <Navbar />
-      <main className="flex-1">
-        <ServicesHeroBanner />
-        <ServicesListSection />
-        <NewsletterSection />
-      </main>
-      <Footer />
+      <ServicesHeroBanner />
+      <ServicesListSection />
+      <IndustriesServed />
+      <FaqSection />
     </>
   );
 }

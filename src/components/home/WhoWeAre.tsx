@@ -30,11 +30,6 @@ interface HighlightCard {
   flipHorizontal?: boolean;
 }
 
-interface WhoWeAreProps {
-  showViewMore?: boolean;
-  highlightFirstCard?: boolean;
-}
-
 const CARDS: HighlightCard[] = [
   {
     title: "Kitchen Products",
@@ -58,10 +53,7 @@ const CARDS: HighlightCard[] = [
   },
 ];
 
-export default function WhoWeAre({
-  showViewMore = true,
-  highlightFirstCard = true,
-}: WhoWeAreProps) {
+export default function WhoWeAre() {
   const reduce = useReducedMotion() ?? false;
 
   const container: Variants = {
@@ -151,11 +143,9 @@ export default function WhoWeAre({
             </motion.p>
           </div>
 
-          {showViewMore && (
-            <motion.div variants={item} className="shrink-0">
-              <ArrowLink href="/about">View more</ArrowLink>
-            </motion.div>
-          )}
+          <motion.div variants={item} className="shrink-0">
+            <ArrowLink href="/about">View more</ArrowLink>
+          </motion.div>
         </motion.div>
 
         {/* Foto tim dan dua kartu */}
@@ -196,7 +186,7 @@ export default function WhoWeAre({
 
           <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:gap-[31px]">
             {CARDS.map((card) => {
-              const primary = highlightFirstCard && card.variant === "primary";
+              const primary = card.variant === "primary";
               return (
                 <motion.div key={card.title} variants={item}>
                   <Link

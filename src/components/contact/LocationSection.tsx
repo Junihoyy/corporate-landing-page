@@ -3,7 +3,7 @@
 import { motion, useReducedMotion, type Variants } from "motion/react";
 import { ArrowUpRight, Clock, MapPin } from "lucide-react";
 import OpenStatus from "./OpenStatus";
-import { COMPANY, mapsEmbed, mapsLink } from "./company";
+import { COMPANY, mapsEmbed, mapsLink } from "@/data/company";
 
 const EASE: [number, number, number, number] = [0.22, 1, 0.36, 1];
 const VIEWPORT = { once: true, margin: "0px 0px -80px 0px" };

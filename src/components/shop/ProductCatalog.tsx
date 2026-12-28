@@ -3,7 +3,7 @@
 import { useCallback, useMemo, useState } from "react";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import { Search, SlidersHorizontal, X } from "lucide-react";
-import ProductCard from "./ProductChard";
+import ProductCard from "./ProductCard";
 import ProductDialog from "./ProductDialog";
 import QuoteDialog from "./QuoteDialog";
 import {

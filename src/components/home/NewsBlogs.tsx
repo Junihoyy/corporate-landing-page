@@ -48,7 +48,7 @@ const POSTS: BlogPost[] = [
     title: "Five Questions to Ask Before Designing a Commercial Kitchen Layout",
     excerpt:
       "From workflow to ventilation, the decisions that shape how smoothly your team cooks and serves.",
-    image: "/images/home/blogs-thumb-2.png",
+    image: "/images/home/project-hotel-kitchen.png",
     imageAlt: "Commercial kitchen with stainless steel work stations",
     href: "/news/commercial-kitchen-layout",
     featured: false,
@@ -61,7 +61,7 @@ const POSTS: BlogPost[] = [
     title: "When to Service Your Kitchen Equipment: A Simple Checklist",
     excerpt:
       "The warning signs to watch for and the maintenance schedule that keeps refrigeration and cooking lines running.",
-    image: "/images/home/blogs-thumb-3.png",
+    image: "/images/home/project-bumn-installation.png",
     imageAlt: "Technician checking commercial kitchen equipment",
     href: "/news/equipment-service-checklist",
     featured: false,

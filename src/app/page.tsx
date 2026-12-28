@@ -1,5 +1,4 @@
-import TopBar from "@/components/home/TopBar";
-import Navbar from "@/components/home/Navbar";
+import type { Metadata } from "next";
 import Hero from "@/components/home/Hero";
 import WhoWeAre from "@/components/home/WhoWeAre";
 import OurServices from "@/components/home/OurServices";
@@ -8,28 +7,28 @@ import FavoriteProducts from "@/components/home/FavoriteProducts";
 import ContactSection from "@/components/home/ContactSection";
 import RecentProjects from "@/components/home/RecentProjects";
 import NewsBlogs from "@/components/home/NewsBlogs";
-import FaqSection from "@/components/home/FaqSection";
-import NewsletterSection from "@/components/home/NewsletterSection";
-import Footer from "@/components/home/Footer";
+import FaqSection from "@/components/shared/FaqSection";
+import NewsletterSection from "@/components/shared/NewsletterSection";
 
-export default function Home() {
+export const metadata: Metadata = {
+  title: "Multikon Erindotama | Kitchen Equipment, Installation & Maintenance",
+  description:
+    "Kitchen equipment, custom stainless steel furniture, installation, and maintenance for restaurants, businesses, and households.",
+};
+
+export default function HomePage() {
   return (
     <>
-      <TopBar />
-      <Navbar />
-      <main className="flex-1">
-        <Hero />
-        <WhoWeAre />
-        <OurServices />
-        <WhyChooseUs />
-        <FavoriteProducts />
-        <ContactSection />
-        <RecentProjects />
-        <NewsBlogs />
-        <FaqSection />
-        <NewsletterSection />
-      </main>
-      <Footer />
+      <Hero />
+      <WhoWeAre />
+      <OurServices />
+      <WhyChooseUs />
+      <FavoriteProducts />
+      <ContactSection />
+      <RecentProjects />
+      <NewsBlogs />
+      <FaqSection />
+      <NewsletterSection />
     </>
   );
 }

@@ -5,11 +5,12 @@ import Link from "next/link";
 import { type KeyboardEvent, useRef, useState } from "react";
 import { motion, useReducedMotion, type Variants } from "motion/react";
 import { Headset, MessageCircle, Minus, Plus } from "lucide-react";
+import { COMPANY } from "@/data/company";
 
 const EASE: [number, number, number, number] = [0.22, 1, 0.36, 1];
 const VIEWPORT = { once: true, margin: "0px 0px -80px 0px" };
 
-const SUPPORT_PHONE = { display: "(021) 4788 - 2634", tel: "+622147882634" };
+const SUPPORT_PHONE = COMPANY.serviceLine;
 
 interface FaqItem {
   id: string;

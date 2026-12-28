@@ -1,39 +1,22 @@
 "use client";
 
 import { useSyncExternalStore } from "react";
-import { getOpenState, subscribeToClock } from "./company";
+import { getOpenState, subscribeToClock } from "@/data/company";
 
-const getServerSnapshot = () => null;
-
-/**
- * Displays a live Open / Closed badge based on Asia/Jakarta business hours.
- */
-export default function OpenStatus() {
-  const state = useSyncExternalStore(
-    subscribeToClock,
-    getOpenState,
-    getServerSnapshot,
-  );
-
-  if (state === null) return null;
-
-  const isOpen = state === "open";
+export default function OpenStatus({ className = "" }: { className?: string }) {
+  // Di server nilainya null, lalu terisi di browser agar tidak terjadi perbedaan render
+  const state = useSyncExternalStore(subscribeToClock, getOpenState, () => null);
+  if (!state) return null;
 
   return (
     <span
-      className={`inline-flex items-center gap-1.5 rounded-full border px-3 py-0.5 font-poppins text-xs font-semibold ${
-        isOpen
-          ? "border-emerald-200 bg-emerald-50 text-emerald-700"
-          : "border-[#d9d9d9] bg-[#f5f5f5] text-[#5f6b76]"
-      }`}
+      className={`inline-flex items-center gap-2 rounded-full bg-[#537895]/10 px-3 py-1 font-poppins text-xs font-semibold text-[#537895] ${className}`}
     >
       <span
         aria-hidden="true"
-        className={`size-1.5 rounded-full ${
-          isOpen ? "bg-emerald-600" : "bg-[#898989]"
-        }`}
+        className={`size-2 rounded-full ${state === "open" ? "bg-[#16a34a]" : "bg-[#9ca3af]"}`}
       />
-      {isOpen ? "Open now" : "Closed now"}
+      {state === "open" ? "Open now" : "Closed now"}
     </span>
   );
 }

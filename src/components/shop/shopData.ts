@@ -1,3 +1,5 @@
+import { COMPANY } from "@/data/company";
+
 export type CategoryId = "sinks" | "refrigeration" | "cooking";
 export type ImageKind = "sink" | "chiller" | "grill";
 export type SortId = "featured" | "price-asc" | "price-desc" | "name";
@@ -29,10 +31,9 @@ export interface QuoteLine {
   qty: number;
 }
 
-/** Ganti dengan kontak perusahaan yang sebenarnya. */
 export const SHOP_CONTACT = {
-  whatsapp: "6281399096871",
-  email: "multikonerindotama@gmail.com",
+  whatsapp: COMPANY.whatsapp,
+  email: COMPANY.email,
 };
 
 export const CATEGORIES: { id: CategoryId; label: string }[] = [

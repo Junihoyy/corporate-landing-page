@@ -2,23 +2,19 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { startTransition, type FormEvent, useEffect, useState } from "react";
+import { type FormEvent, useState, useSyncExternalStore } from "react";
 import { ArrowRight, ArrowUp, Mail, MapPin, Phone, Smartphone } from "lucide-react";
+import { COMPANY } from "@/data/company";
 import { newsletterSchema } from "@/lib/validations";
 
 /* ---------- Data (ganti dengan data asli perusahaan) ---------- */
 
-const COMPANY_NAME = "Multikon Erindotama";
+const COMPANY_NAME = COMPANY.brand;
 const CREDIT_NAME = "Farhan Hariri";
-const ADDRESS =
-  "Jl. Raya Jatinegara Kaum No.17A, Klender, Pulogadung, Jakarta Timur, DKI Jakarta, Indonesia";
-const TELEPHONE = { display: "(021) 2938 - 5106", tel: "+622129385106" };
-const MOBILE_NUMBERS = [
-  { display: "0813 - 9909 - 6871", tel: "+6281399096871" },
-  { display: "0858 - 8573 - 9462", tel: "+6285885739462" },
-  { display: "0852 - 2993 - 3042", tel: "+6285229933042" },
-];
-const EMAIL = "multikonerindotama@gmail.com";
+const ADDRESS = COMPANY.address;
+const TELEPHONE = COMPANY.telephone;
+const MOBILE_NUMBERS = COMPANY.mobiles;
+const EMAIL = COMPANY.email;
 
 const NAV_LINKS = [
   { label: "Home", href: "/" },
@@ -37,17 +33,15 @@ const SOCIAL_LINKS = [
 
 type Status = "idle" | "sending" | "success" | "error";
 
+const subscribeNoop = () => () => {};
+const getClientYear = () => new Date().getFullYear();
+const getServerYear = () => null;
+
 export default function Footer() {
+  const year = useSyncExternalStore(subscribeNoop, getClientYear, getServerYear);
   const [email, setEmail] = useState("");
   const [status, setStatus] = useState<Status>("idle");
   const [message, setMessage] = useState("");
-  const [currentYear, setCurrentYear] = useState<number | null>(null);
-
-  useEffect(() => {
-    startTransition(() => {
-      setCurrentYear(new Date().getFullYear());
-    });
-  }, []);
 
   async function handleSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -250,8 +244,7 @@ export default function Footer() {
       <div className="bg-[#2f4d68]">
         <div className="mx-auto flex w-full max-w-[1440px] flex-col items-center justify-between gap-3 px-6 py-5 text-center font-poppins text-[13px] sm:px-12 lg:flex-row lg:px-[70px] lg:text-left">
           <p>
-            &copy; <span>{currentYear ?? ""}</span> CV.{" "}
-            {COMPANY_NAME}. All rights reserved.
+            &copy; {year ? `${year} ` : ""}CV. {COMPANY_NAME}. All rights reserved.
           </p>
           <div className="flex flex-wrap items-center justify-center gap-4">
             <p className="text-white/80">

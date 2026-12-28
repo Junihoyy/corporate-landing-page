@@ -2,7 +2,7 @@
 
 import { motion, useReducedMotion, type Variants } from "motion/react";
 import { Headset, Mail, MessageCircle, Phone } from "lucide-react";
-import { COMPANY, whatsappLink } from "./company";
+import { COMPANY, whatsappLink } from "@/data/company";
 
 const EASE: [number, number, number, number] = [0.22, 1, 0.36, 1];
 const VIEWPORT = { once: true, margin: "0px 0px -80px 0px" };

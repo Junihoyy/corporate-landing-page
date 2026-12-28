@@ -1,3 +1,5 @@
+import { COMPANY } from "@/data/company";
+
 export type ServiceIconName =
   | "consultation"
   | "equipment"
@@ -119,7 +121,7 @@ export const SERVICES_LIST: ServiceDetailItem[] = [
     description:
       "Our 24/7 service line is there when you need help, from questions about your equipment to maintenance support, with a quick response from our team.",
     bullets: [
-      "24/7 service line: (021) 4788 - 2634",
+      `24/7 service line: ${COMPANY.serviceLine.display}`,
       "Maintenance support for your equipment",
       "Quick response from our team",
       "Reach us by phone or through our website",

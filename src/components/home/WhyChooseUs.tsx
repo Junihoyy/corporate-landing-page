@@ -57,13 +57,7 @@ const FEATURES: Feature[] = [
   },
 ];
 
-interface WhyChooseUsProps {
-  showViewMore?: boolean;
-}
-
-export default function WhyChooseUs({
-  showViewMore = true,
-}: WhyChooseUsProps) {
+export default function WhyChooseUs() {
   const reduce = useReducedMotion() ?? false;
   const [active, setActive] = useState(0);
   const [videoFailed, setVideoFailed] = useState(false);
@@ -149,11 +143,9 @@ export default function WhyChooseUs({
             </h2>
           </div>
 
-          {showViewMore && (
-            <motion.div variants={item} className="shrink-0 lg:mb-2">
-              <ArrowLink href="/about">View more</ArrowLink>
-            </motion.div>
-          )}
+          <motion.div variants={item} className="shrink-0 lg:mb-2">
+            <ArrowLink href="/about">View more</ArrowLink>
+          </motion.div>
         </motion.div>
 
         {/* Dua kolom */}
