@@ -105,7 +105,7 @@ export default function FaqSection() {
         >
           <motion.p
             variants={item}
-            className="flex items-center gap-3 font-inter text-base font-semibold text-[#537895] sm:text-[20px]"
+            className="flex items-center gap-3 font-inter text-base font-semibold text-[#4f7390] sm:text-[20px]"
           >
             <span aria-hidden="true" className="h-[2px] w-8 bg-[#f4a261]" />
             FAQs
@@ -117,7 +117,7 @@ export default function FaqSection() {
           >
             <span className="-mb-[0.1em] block overflow-hidden pb-[0.1em]">
               <motion.span variants={line} className="block">
-                <span className="text-[#537895]">Questions? </span>
+                <span className="text-[#4f7390]">Questions? </span>
                 <span className="text-[#d4661a]">Look Here.</span>
               </motion.span>
             </span>
@@ -148,8 +148,8 @@ export default function FaqSection() {
                   <div
                     className={`rounded-2xl transition-colors duration-300 ${
                       isOpen
-                        ? "bg-[#537895] text-white"
-                        : "border border-[#d9d9d9] bg-white text-[#537895] hover:border-[#537895]/60"
+                        ? "bg-[#4f7390] text-white"
+                        : "border border-[#d9d9d9] bg-white text-[#4f7390] hover:border-[#4f7390]/60"
                     }`}
                   >
                     <h3>
@@ -171,7 +171,7 @@ export default function FaqSection() {
                         <span
                           aria-hidden="true"
                           className={`grid size-8 shrink-0 place-items-center rounded-full transition-colors duration-300 ${
-                            isOpen ? "bg-white/15" : "bg-[#537895]/10"
+                            isOpen ? "bg-white/15" : "bg-[#4f7390]/10"
                           }`}
                         >
                           {isOpen ? (
@@ -209,7 +209,7 @@ export default function FaqSection() {
 
           {/* Kolom bantuan */}
           <motion.div variants={item} className="flex flex-col gap-5">
-            <div className="rounded-2xl bg-[#537895] p-8 text-white">
+            <div className="rounded-2xl bg-[#4f7390] p-8 text-white">
               <span className="grid size-12 place-items-center rounded-full bg-[#f4a261] text-[#16283b]">
                 <MessageCircle className="size-6" aria-hidden="true" />
               </span>
@@ -220,7 +220,7 @@ export default function FaqSection() {
                 Our team will answer all your questions and respond quickly.
               </p>
               <Link
-                href="/#contact"
+                href="/contact"
                 className="mt-6 inline-flex h-12 items-center rounded-full bg-[#f4a261] px-7 font-montserrat text-[15px] font-semibold text-[#16283b] transition-colors duration-200 hover:bg-[#f7b27a] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
               >
                 Contact us
@@ -229,26 +229,26 @@ export default function FaqSection() {
 
             <div className="flex items-stretch gap-4">
               <div className="flex flex-1 items-start gap-4 rounded-2xl border border-[#d9d9d9] bg-white p-6">
-                <span className="grid size-12 shrink-0 place-items-center rounded-full bg-[#537895]/10 text-[#537895]">
+                <span className="grid size-12 shrink-0 place-items-center rounded-full bg-[#4f7390]/10 text-[#4f7390]">
                   <Headset className="size-6" aria-hidden="true" />
                 </span>
                 <div>
                   <p className="font-poppins text-sm text-[#5f6b76]">
                     Your comfort, our priority
                   </p>
-                  <p className="font-poppins text-[24px] font-bold leading-tight text-[#537895]">
+                  <p className="font-poppins text-[24px] font-bold leading-tight text-[#4f7390]">
                     24/7 Service
                   </p>
                   <a
                     href={`tel:${SUPPORT_PHONE.tel}`}
-                    className="mt-1 inline-block font-poppins text-sm font-medium text-[#09203f] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#537895]"
+                    className="mt-1 inline-block font-poppins text-sm font-medium text-[#09203f] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#4f7390]"
                   >
                     {SUPPORT_PHONE.display}
                   </a>
                 </div>
               </div>
 
-              <div className="relative hidden w-[150px] shrink-0 rounded-2xl bg-[#537895] sm:block">
+              <div className="relative hidden w-[150px] shrink-0 rounded-2xl bg-[#4f7390] sm:block">
                 <Image
                   src="/images/home/faq-support-person.png"
                   alt="Customer service specialist"

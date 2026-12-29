@@ -56,7 +56,7 @@ const STORY_ITEMS: StoryItem[] = [
       "Tell us your location and we will arrange delivery and installation for your project.",
     image: "/images/about/story-milestone-1.png",
     imageAlt: "Multikon Erindotama specialist assembling commercial hardware",
-    href: "/#contact",
+    href: "/contact",
     linkLabel: "Ask about delivery",
   },
   {
@@ -101,7 +101,7 @@ export default function OurStorySection() {
         >
           <motion.p
             variants={item}
-            className="flex items-center gap-3 font-inter text-base font-semibold text-[#537895] sm:text-[20px]"
+            className="flex items-center gap-3 font-inter text-base font-semibold text-[#4f7390] sm:text-[20px]"
           >
             <span aria-hidden="true" className="h-[2px] w-8 bg-[#f4a261]" />
             Our Story
@@ -109,7 +109,7 @@ export default function OurStorySection() {
           <motion.h2
             variants={item}
             id="our-story-heading"
-            className="mt-2 font-poppins text-[30px] font-bold leading-[1.2] text-[#537895] sm:text-[38px] lg:text-[44px]"
+            className="mt-2 font-poppins text-[30px] font-bold leading-[1.2] text-[#4f7390] sm:text-[38px] lg:text-[44px]"
           >
             What defines us
           </motion.h2>
@@ -152,7 +152,7 @@ export default function OurStorySection() {
                 <div className="max-w-[520px]">
                   <motion.p
                     variants={item}
-                    className="font-poppins text-sm font-semibold text-[#c25d17]"
+                    className="font-poppins text-sm font-semibold text-[#b45a1b]"
                   >
                     {story.label}
                   </motion.p>
@@ -171,7 +171,7 @@ export default function OurStorySection() {
                   <motion.div variants={item}>
                     <Link
                       href={story.href}
-                      className="group mt-5 inline-flex items-center gap-2 font-poppins text-[15px] font-semibold text-[#537895] underline-offset-4 hover:underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#537895]"
+                      className="group mt-5 inline-flex items-center gap-2 font-poppins text-[15px] font-semibold text-[#4f7390] underline-offset-4 hover:underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#4f7390]"
                     >
                       {story.linkLabel}
                       <ArrowRight

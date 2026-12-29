@@ -57,7 +57,7 @@ export default function ContactSection() {
         >
           <motion.p
             variants={item}
-            className="flex items-center gap-3 font-inter text-base font-semibold text-[#537895] sm:text-[20px]"
+            className="flex items-center gap-3 font-inter text-base font-semibold text-[#4f7390] sm:text-[20px]"
           >
             <span aria-hidden="true" className="h-[2px] w-8 bg-[#f4a261]" />
             Contact Us
@@ -68,7 +68,7 @@ export default function ContactSection() {
             className="mt-2 font-poppins text-[32px] font-bold leading-[1.2] sm:text-[40px] lg:text-[48px]"
           >
             <span className="-mb-[0.1em] block overflow-hidden pb-[0.1em]">
-              <motion.span variants={line} className="block text-[#537895]">
+              <motion.span variants={line} className="block text-[#4f7390]">
                 Have a Project Idea?
               </motion.span>
             </span>
@@ -101,7 +101,7 @@ export default function ContactSection() {
           <motion.aside
             variants={item}
             aria-label="Contact details"
-            className="divide-y divide-white/20 self-start rounded-3xl bg-[#537895] p-7 text-white lg:p-8"
+            className="divide-y divide-white/20 self-start rounded-3xl bg-[#4f7390] p-7 text-white lg:p-8"
           >
             <div className="pb-5">
               <h3 className="font-montserrat text-[22px] font-bold">Address</h3>

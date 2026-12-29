@@ -109,7 +109,7 @@ export default function ShopGuide() {
           >
             <motion.p
               variants={item}
-              className="flex items-center gap-3 font-inter text-base font-semibold text-[#537895] sm:text-[20px]"
+              className="flex items-center gap-3 font-inter text-base font-semibold text-[#4f7390] sm:text-[20px]"
             >
               <span aria-hidden="true" className="h-[2px] w-8 bg-[#f4a261]" />
               Buying Guide
@@ -117,7 +117,7 @@ export default function ShopGuide() {
             <motion.h2
               variants={item}
               id="buying-guide-heading"
-              className="mt-2 font-poppins text-[30px] font-bold leading-[1.2] text-[#537895] sm:text-[38px] lg:text-[44px]"
+              className="mt-2 font-poppins text-[30px] font-bold leading-[1.2] text-[#4f7390] sm:text-[38px] lg:text-[44px]"
             >
               How to choose the right equipment
             </motion.h2>
@@ -128,8 +128,8 @@ export default function ShopGuide() {
               Four things to check before you order. Not sure? Our team will
               help you work it out.{" "}
               <Link
-                href="/#contact"
-                className="font-semibold text-[#537895] underline underline-offset-4 hover:text-[#466883] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#537895]"
+                href="/contact"
+                className="font-semibold text-[#4f7390] underline underline-offset-4 hover:text-[#466883] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#4f7390]"
               >
                 Talk to us
               </Link>
@@ -150,7 +150,7 @@ export default function ShopGuide() {
                 variants={item}
                 className="rounded-2xl border border-[#d9d9d9] bg-white p-6"
               >
-                <span className="grid size-12 place-items-center rounded-xl bg-[#537895]/10 text-[#537895]">
+                <span className="grid size-12 place-items-center rounded-xl bg-[#4f7390]/10 text-[#4f7390]">
                   <Icon className="size-6" aria-hidden="true" />
                 </span>
                 <h3 className="mt-4 font-poppins text-lg font-semibold text-[#09203f]">
@@ -185,7 +185,7 @@ export default function ShopGuide() {
           >
             {ASSURANCES.map(({ title, description, icon: Icon, href }) => (
               <motion.li key={title} variants={item} className="flex items-start gap-4">
-                <span className="grid size-11 shrink-0 place-items-center rounded-full bg-[#537895] text-white">
+                <span className="grid size-11 shrink-0 place-items-center rounded-full bg-[#4f7390] text-white">
                   <Icon className="size-5" aria-hidden="true" />
                 </span>
                 <div>
@@ -193,7 +193,7 @@ export default function ShopGuide() {
                     {href ? (
                       <Link
                         href={href}
-                        className="underline-offset-4 hover:underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#537895]"
+                        className="underline-offset-4 hover:underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#4f7390]"
                       >
                         {title}
                       </Link>

@@ -111,7 +111,7 @@ export default function WhoWeAre() {
           <div className="flex w-full max-w-[640px] flex-col gap-4">
             <motion.p
               variants={item}
-              className="flex items-center gap-[10px] font-inter text-base font-semibold text-[#537895] sm:text-[20px]"
+              className="flex items-center gap-[10px] font-inter text-base font-semibold text-[#4f7390] sm:text-[20px]"
             >
               <span aria-hidden="true" className="h-[2px] w-7 bg-[#f4a261]" />
               Who We Are
@@ -127,7 +127,7 @@ export default function WhoWeAre() {
                 </motion.span>
               </span>
               <span className="-mb-[0.1em] block overflow-hidden pb-[0.1em]">
-                <motion.span variants={line} className="block text-[#537895]">
+                <motion.span variants={line} className="block text-[#4f7390]">
                   kitchen equipment you need
                 </motion.span>
               </span>
@@ -191,7 +191,7 @@ export default function WhoWeAre() {
                 <motion.div key={card.title} variants={item}>
                   <Link
                     href={card.href}
-                    className="group flex h-full flex-col focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#537895]"
+                    className="group flex h-full flex-col focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#4f7390]"
                   >
                     <div className="relative h-[220px] w-full overflow-hidden sm:h-[250px]">
                       <div
@@ -210,20 +210,20 @@ export default function WhoWeAre() {
                     <div
                       className={`relative flex min-h-[132px] flex-1 flex-col justify-center gap-1 border px-[18px] py-4 pr-16 ${
                         primary
-                          ? "border-[#537895] border-t-4 border-t-[#f4a261] bg-[#537895]"
+                          ? "border-[#4f7390] border-t-4 border-t-[#f4a261] bg-[#4f7390]"
                           : "border-[#9ca3af]/30 bg-white"
                       }`}
                     >
                       <h3
                         className={`font-poppins text-[20px] font-bold leading-snug ${
-                          primary ? "text-white" : "text-[#537895]"
+                          primary ? "text-white" : "text-[#4f7390]"
                         }`}
                       >
                         {card.title}
                       </h3>
                       <p
                         className={`font-montserrat text-[15px] font-medium leading-6 ${
-                          primary ? "text-white/90" : "text-[#5f6b76]"
+                          primary ? "text-white" : "text-[#5f6b76]"
                         }`}
                       >
                         {card.description}
@@ -233,7 +233,7 @@ export default function WhoWeAre() {
                         className={`absolute bottom-4 right-4 grid size-9 place-items-center rounded-full transition-colors duration-300 group-hover:bg-[#f4a261] group-hover:text-[#16283b] ${
                           primary
                             ? "bg-white/15 text-white"
-                            : "bg-[#dee4ed] text-[#537895]"
+                            : "bg-[#dee4ed] text-[#4f7390]"
                         }`}
                       >
                         <ArrowUpRight className="size-4 transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 motion-reduce:transition-none" />

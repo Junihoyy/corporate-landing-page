@@ -4,7 +4,7 @@ export default function ProjectsHeroBanner() {
   return (
     <section
       aria-labelledby="projects-page-heading"
-      className="w-full bg-[#537895] text-white"
+      className="w-full bg-[#4f7390] text-white"
     >
       <div className="mx-auto w-full max-w-[1440px] px-6 py-12 sm:px-12 sm:py-16 lg:px-[70px] lg:py-20">
         <nav aria-label="Breadcrumb" className="font-poppins text-sm">

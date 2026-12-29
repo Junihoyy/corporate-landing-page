@@ -8,6 +8,13 @@ export const COMPANY = {
   brand: "Multikon Erindotama",
   address:
     "Jl. Raya Jatinegara Kaum No.17A, Klender, Pulogadung, Jakarta Timur, DKI Jakarta, Indonesia",
+  /** Dipakai untuk data terstruktur (SEO). Samakan dengan alamat di atas. */
+  addressParts: {
+    street: "Jl. Raya Jatinegara Kaum No.17A, Klender, Pulogadung",
+    locality: "Jakarta Timur",
+    region: "DKI Jakarta",
+    country: "ID",
+  },
   telephone: { display: "(021) 2938 - 5106", tel: "+622129385106" },
   mobiles: [
     { display: "0813 - 9909 - 6871", tel: "+6281399096871" },
@@ -39,7 +46,7 @@ export const mapsEmbed = `https://www.google.com/maps?q=${encodeURIComponent(
 /* ---------- Status buka atau tutup berdasarkan waktu Jakarta ---------- */
 
 /** Jam buka dalam menit sejak tengah malam. Samakan dengan COMPANY.hours. */
-const SCHEDULE = { weekday: [10 * 60, 20 * 60], weekend: [11 * 60, 18 * 60] };
+export const SCHEDULE = { weekday: [10 * 60, 20 * 60], weekend: [11 * 60, 18 * 60] };
 
 export type OpenState = "open" | "closed" | null;
 
@@ -62,3 +69,8 @@ export function subscribeToClock(callback: () => void) {
   const id = setInterval(callback, 60_000);
   return () => clearInterval(id);
 }
+
+/** Alamat dasar situs. Isi NEXT_PUBLIC_SITE_URL di .env.local dan di pengaturan hosting. */
+export const SITE_URL = (
+  process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000"
+).replace(/\/$/, "");

@@ -8,7 +8,7 @@ const EASE: [number, number, number, number] = [0.22, 1, 0.36, 1];
 const VIEWPORT = { once: true, margin: "0px 0px -80px 0px" };
 
 const linkClass =
-  "font-poppins text-[15px] font-semibold text-[#537895] underline-offset-4 hover:underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#537895]";
+  "font-poppins text-[15px] font-semibold text-[#4f7390] underline-offset-4 hover:underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#4f7390]";
 
 export default function ContactChannels() {
   const reduce = useReducedMotion() ?? false;
@@ -27,7 +27,7 @@ export default function ContactChannels() {
   const cardClass =
     "flex h-full flex-col rounded-2xl border border-[#d9d9d9] bg-white p-6";
   const iconClass =
-    "grid size-12 place-items-center rounded-xl bg-[#537895] text-white";
+    "grid size-12 place-items-center rounded-xl bg-[#4f7390] text-white";
 
   return (
     <section

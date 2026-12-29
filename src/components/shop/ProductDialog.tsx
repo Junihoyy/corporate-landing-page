@@ -74,12 +74,12 @@ export default function ProductDialog({
               type="button"
               onClick={onClose}
               aria-label="Close details"
-              className="absolute right-3 top-3 grid size-10 place-items-center rounded-full bg-white text-[#09203f] shadow-md transition-colors hover:bg-[#f5f5f5] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#537895]"
+              className="absolute right-3 top-3 grid size-10 place-items-center rounded-full bg-white text-[#09203f] shadow-md transition-colors hover:bg-[#f5f5f5] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#4f7390]"
             >
               <X className="size-5" aria-hidden="true" />
             </button>
 
-            <p className="font-poppins text-sm font-semibold text-[#c25d17]">
+            <p className="font-poppins text-sm font-semibold text-[#b45a1b]">
               {categoryLabel}
             </p>
             <h2 className="mt-1 pr-8 font-poppins text-[26px] font-bold leading-tight text-[#09203f]">
@@ -102,10 +102,10 @@ export default function ProductDialog({
                       type="button"
                       aria-pressed={selected}
                       onClick={() => onVariantChange(v.id)}
-                      className={`rounded-full border px-4 py-2 font-poppins text-sm font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#537895] ${
+                      className={`rounded-full border px-4 py-2 font-poppins text-sm font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#4f7390] ${
                         selected
-                          ? "border-[#537895] bg-[#537895] text-white"
-                          : "border-[#d9d9d9] bg-white text-[#3f4f5d] hover:border-[#537895]"
+                          ? "border-[#4f7390] bg-[#4f7390] text-white"
+                          : "border-[#d9d9d9] bg-white text-[#3f4f5d] hover:border-[#4f7390]"
                       }`}
                     >
                       {v.label}
@@ -115,7 +115,7 @@ export default function ProductDialog({
               </div>
             </fieldset>
 
-            <p className="mt-5 font-poppins text-[28px] font-bold text-[#537895]">
+            <p className="mt-5 font-poppins text-[28px] font-bold text-[#4f7390]">
               {formatRupiah(variant.price)}
             </p>
             <p className="mt-1 font-poppins text-[13px] leading-5 text-[#5f6b76]">
@@ -131,7 +131,7 @@ export default function ProductDialog({
                 >
                   <span
                     aria-hidden="true"
-                    className="mt-0.5 grid size-5 shrink-0 place-items-center rounded-full bg-[#537895]/10 text-[#537895]"
+                    className="mt-0.5 grid size-5 shrink-0 place-items-center rounded-full bg-[#4f7390]/10 text-[#4f7390]"
                   >
                     <Check className="size-3" strokeWidth={3} />
                   </span>
@@ -156,10 +156,10 @@ export default function ProductDialog({
                 type="button"
                 onClick={onToggleQuote}
                 aria-pressed={inQuote}
-                className={`inline-flex h-12 flex-1 items-center justify-center gap-2 rounded-full border font-poppins text-[15px] font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#537895] ${
+                className={`inline-flex h-12 flex-1 items-center justify-center gap-2 rounded-full border font-poppins text-[15px] font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#4f7390] ${
                   inQuote
-                    ? "border-[#537895] bg-[#537895] text-white"
-                    : "border-[#537895] bg-[#537895] text-white hover:bg-[#466883]"
+                    ? "border-[#4f7390] bg-[#4f7390] text-white"
+                    : "border-[#4f7390] bg-[#4f7390] text-white hover:bg-[#466883]"
                 }`}
               >
                 {inQuote ? (
@@ -178,7 +178,7 @@ export default function ProductDialog({
                 href={askLink}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex h-12 flex-1 items-center justify-center gap-2 rounded-full border border-[#537895] font-poppins text-[15px] font-semibold text-[#537895] transition-colors hover:bg-[#537895] hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#537895]"
+                className="inline-flex h-12 flex-1 items-center justify-center gap-2 rounded-full border border-[#4f7390] font-poppins text-[15px] font-semibold text-[#4f7390] transition-colors hover:bg-[#4f7390] hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#4f7390]"
               >
                 <MessageCircle className="size-4" aria-hidden="true" />
                 Ask on WhatsApp

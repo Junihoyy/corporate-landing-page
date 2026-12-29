@@ -63,7 +63,7 @@ export default function ProjectCapabilitiesSection() {
         <div>
           <motion.p
             variants={item}
-            className="flex items-center gap-3 font-inter text-base font-semibold text-[#537895] sm:text-[20px]"
+            className="flex items-center gap-3 font-inter text-base font-semibold text-[#4f7390] sm:text-[20px]"
           >
             <span aria-hidden="true" className="h-[2px] w-8 bg-[#f4a261]" />
             Start Your Project
@@ -71,7 +71,7 @@ export default function ProjectCapabilitiesSection() {
           <motion.h2
             variants={item}
             id="project-capabilities-heading"
-            className="mt-2 font-poppins text-[30px] font-bold leading-[1.2] text-[#537895] sm:text-[38px] lg:text-[44px]"
+            className="mt-2 font-poppins text-[30px] font-bold leading-[1.2] text-[#4f7390] sm:text-[38px] lg:text-[44px]"
           >
             Planning a kitchen project?
           </motion.h2>
@@ -83,11 +83,11 @@ export default function ProjectCapabilitiesSection() {
             kitchen that is practical, safe, and built to last.
           </motion.p>
           <motion.div variants={item} className="mt-8">
-            <ArrowLink href="/#contact">Contact us</ArrowLink>
+            <ArrowLink href="/contact">Contact us</ArrowLink>
           </motion.div>
         </div>
 
-        <ul className="divide-y divide-white/25 rounded-2xl bg-[#537895] px-6 py-2 text-white sm:px-8">
+        <ul className="divide-y divide-white/25 rounded-2xl bg-[#4f7390] px-6 py-2 text-white sm:px-8">
           {CAPABILITIES.map(({ title, description, icon: Icon }) => (
             <motion.li
               key={title}

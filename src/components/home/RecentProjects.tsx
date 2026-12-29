@@ -122,7 +122,7 @@ export default function RecentProjects() {
   return (
     <section
       aria-labelledby="recent-projects-heading"
-      className="w-full overflow-x-clip bg-[#537895] py-16 sm:py-20 lg:py-[84px]"
+      className="w-full overflow-x-clip bg-[#4f7390] py-16 sm:py-20 lg:py-[84px]"
     >
       <div className="mx-auto w-full max-w-[1440px] px-6 sm:px-12 lg:px-[70px]">
         {/* Judul */}
@@ -160,7 +160,7 @@ export default function RecentProjects() {
 
           <motion.p
             variants={item}
-            className="mt-5 max-w-[520px] font-poppins text-sm leading-[26px] text-white/90 sm:text-base sm:leading-7"
+            className="mt-5 max-w-[520px] font-poppins text-sm leading-[26px] text-white sm:text-base sm:leading-7"
           >
             A look at kitchens we have installed and equipped for our clients.
           </motion.p>

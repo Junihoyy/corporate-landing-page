@@ -37,7 +37,7 @@ export default function LocationSection() {
         <div>
           <motion.p
             variants={item}
-            className="flex items-center gap-3 font-inter text-base font-semibold text-[#537895] sm:text-[20px]"
+            className="flex items-center gap-3 font-inter text-base font-semibold text-[#4f7390] sm:text-[20px]"
           >
             <span aria-hidden="true" className="h-[2px] w-8 bg-[#f4a261]" />
             Find Us
@@ -45,14 +45,14 @@ export default function LocationSection() {
           <motion.h2
             variants={item}
             id="location-heading"
-            className="mt-2 font-poppins text-[30px] font-bold leading-[1.2] text-[#537895] sm:text-[38px] lg:text-[44px]"
+            className="mt-2 font-poppins text-[30px] font-bold leading-[1.2] text-[#4f7390] sm:text-[38px] lg:text-[44px]"
           >
             Our location
           </motion.h2>
 
           <motion.div variants={item} className="mt-8 space-y-8">
             <div className="flex items-start gap-4">
-              <span className="grid size-11 shrink-0 place-items-center rounded-full bg-[#537895] text-white">
+              <span className="grid size-11 shrink-0 place-items-center rounded-full bg-[#4f7390] text-white">
                 <MapPin className="size-5" aria-hidden="true" />
               </span>
               <div>
@@ -68,7 +68,7 @@ export default function LocationSection() {
             </div>
 
             <div className="flex items-start gap-4">
-              <span className="grid size-11 shrink-0 place-items-center rounded-full bg-[#537895] text-white">
+              <span className="grid size-11 shrink-0 place-items-center rounded-full bg-[#4f7390] text-white">
                 <Clock className="size-5" aria-hidden="true" />
               </span>
               <div>
@@ -96,7 +96,7 @@ export default function LocationSection() {
               href={mapsLink}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex h-12 items-center gap-2 rounded-full bg-[#537895] px-7 font-montserrat text-base font-semibold text-white transition-colors duration-200 hover:bg-[#466883] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#537895]"
+              className="inline-flex h-12 items-center gap-2 rounded-full bg-[#4f7390] px-7 font-montserrat text-base font-semibold text-white transition-colors duration-200 hover:bg-[#466883] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#4f7390]"
             >
               Get directions
               <ArrowUpRight className="size-4" aria-hidden="true" />

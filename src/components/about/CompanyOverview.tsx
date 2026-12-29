@@ -80,7 +80,7 @@ export default function CompanyOverview() {
           <div>
             <motion.p
               variants={item}
-              className="flex items-center gap-3 font-inter text-base font-semibold text-[#537895] sm:text-[20px]"
+              className="flex items-center gap-3 font-inter text-base font-semibold text-[#4f7390] sm:text-[20px]"
             >
               <span aria-hidden="true" className="h-[2px] w-8 bg-[#f4a261]" />
               Who We Are
@@ -88,7 +88,7 @@ export default function CompanyOverview() {
 
             <h2
               id="overview-heading"
-              className="mt-2 font-poppins text-[30px] font-bold leading-[1.2] text-[#537895] sm:text-[38px] lg:text-[44px]"
+              className="mt-2 font-poppins text-[30px] font-bold leading-[1.2] text-[#4f7390] sm:text-[38px] lg:text-[44px]"
             >
               <span className="-mb-[0.1em] block overflow-hidden pb-[0.1em]">
                 <motion.span variants={line} className="block">
@@ -146,7 +146,7 @@ export default function CompanyOverview() {
         >
           {FACTS.map((fact) => (
             <motion.div key={fact.label} variants={item}>
-              <dt className="font-poppins text-[26px] font-bold leading-tight text-[#537895] sm:text-[34px]">
+              <dt className="font-poppins text-[26px] font-bold leading-tight text-[#4f7390] sm:text-[34px]">
                 {fact.value}
               </dt>
               <dd className="mt-1 font-poppins text-sm leading-6 text-[#5f6b76]">
@@ -172,9 +172,9 @@ export default function CompanyOverview() {
               <motion.li
                 key={value.title}
                 variants={item}
-                className="border-t-2 border-[#537895] pt-5"
+                className="border-t-2 border-[#4f7390] pt-5"
               >
-                <h4 className="font-poppins text-lg font-semibold text-[#537895]">
+                <h4 className="font-poppins text-lg font-semibold text-[#4f7390]">
                   {value.title}
                 </h4>
                 <p className="mt-2 font-poppins text-[15px] leading-7 text-[#3f4f5d]">

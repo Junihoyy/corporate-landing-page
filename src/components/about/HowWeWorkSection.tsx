@@ -63,7 +63,7 @@ export default function HowWeWorkSection() {
         >
           <motion.p
             variants={item}
-            className="flex items-center gap-3 font-inter text-base font-semibold text-[#537895] sm:text-[20px]"
+            className="flex items-center gap-3 font-inter text-base font-semibold text-[#4f7390] sm:text-[20px]"
           >
             <span aria-hidden="true" className="h-[2px] w-8 bg-[#f4a261]" />
             Our Process
@@ -71,7 +71,7 @@ export default function HowWeWorkSection() {
           <motion.h2
             variants={item}
             id="how-we-work-heading"
-            className="mt-2 font-poppins text-[30px] font-bold leading-[1.2] text-[#537895] sm:text-[38px] lg:text-[44px]"
+            className="mt-2 font-poppins text-[30px] font-bold leading-[1.2] text-[#4f7390] sm:text-[38px] lg:text-[44px]"
           >
             How we deliver kitchen solutions
           </motion.h2>
@@ -93,11 +93,11 @@ export default function HowWeWorkSection() {
           {/* Garis penghubung antar langkah, hanya di layar lebar */}
           <div
             aria-hidden="true"
-            className="absolute left-6 right-6 top-6 hidden h-px bg-[#537895]/25 md:block"
+            className="absolute left-6 right-6 top-6 hidden h-px bg-[#4f7390]/25 md:block"
           >
             <motion.div
               variants={draw}
-              className="h-full w-full origin-left bg-[#537895]"
+              className="h-full w-full origin-left bg-[#4f7390]"
             />
           </div>
 
@@ -105,7 +105,7 @@ export default function HowWeWorkSection() {
             <motion.li key={step.title} variants={item} className="relative">
               <span
                 aria-hidden="true"
-                className="relative z-10 grid size-12 place-items-center rounded-full bg-[#537895] font-poppins text-lg font-semibold text-white ring-8 ring-white"
+                className="relative z-10 grid size-12 place-items-center rounded-full bg-[#4f7390] font-poppins text-lg font-semibold text-white ring-8 ring-white"
               >
                 {index + 1}
               </span>

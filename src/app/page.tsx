@@ -9,6 +9,7 @@ import RecentProjects from "@/components/home/RecentProjects";
 import NewsBlogs from "@/components/home/NewsBlogs";
 import FaqSection from "@/components/shared/FaqSection";
 import NewsletterSection from "@/components/shared/NewsletterSection";
+import LocalBusinessJsonLd from "@/components/seo/LocalBusinessJsonLd";
 
 export const metadata: Metadata = {
   title: "Multikon Erindotama | Kitchen Equipment, Installation & Maintenance",
@@ -19,6 +20,7 @@ export const metadata: Metadata = {
 export default function HomePage() {
   return (
     <>
+      <LocalBusinessJsonLd />
       <Hero />
       <WhoWeAre />
       <OurServices />

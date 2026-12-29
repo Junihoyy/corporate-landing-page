@@ -52,7 +52,7 @@ export default function ContactFormSection() {
         <div>
           <motion.p
             variants={item}
-            className="flex items-center gap-3 font-inter text-base font-semibold text-[#537895] sm:text-[20px]"
+            className="flex items-center gap-3 font-inter text-base font-semibold text-[#4f7390] sm:text-[20px]"
           >
             <span aria-hidden="true" className="h-[2px] w-8 bg-[#f4a261]" />
             Send a Message
@@ -60,7 +60,7 @@ export default function ContactFormSection() {
           <motion.h2
             variants={item}
             id="contact-form-heading"
-            className="mt-2 font-poppins text-[30px] font-bold leading-[1.2] text-[#537895] sm:text-[38px] lg:text-[44px]"
+            className="mt-2 font-poppins text-[30px] font-bold leading-[1.2] text-[#4f7390] sm:text-[38px] lg:text-[44px]"
           >
             Tell us about your project
           </motion.h2>
@@ -80,7 +80,7 @@ export default function ContactFormSection() {
         <motion.aside
           variants={item}
           aria-label="What to expect"
-          className="self-start rounded-3xl bg-[#537895] p-7 text-white lg:mt-[120px] lg:p-8"
+          className="self-start rounded-3xl bg-[#4f7390] p-7 text-white lg:mt-[120px] lg:p-8"
         >
           <h3 className="font-poppins text-[22px] font-bold">What happens next</h3>
           <ol className="mt-5 space-y-5">
@@ -88,7 +88,7 @@ export default function ContactFormSection() {
               <li key={step.title} className="flex items-start gap-4">
                 <span
                   aria-hidden="true"
-                  className="grid size-9 shrink-0 place-items-center rounded-full bg-white font-poppins text-sm font-bold text-[#537895]"
+                  className="grid size-9 shrink-0 place-items-center rounded-full bg-white font-poppins text-sm font-bold text-[#4f7390]"
                 >
                   {index + 1}
                 </span>

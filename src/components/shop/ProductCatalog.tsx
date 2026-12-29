@@ -173,7 +173,7 @@ export default function ProductCatalog() {
   const selectedVariant = selectedProduct ? getVariant(selectedProduct) : null;
 
   const radioClass =
-    "flex cursor-pointer items-center justify-between gap-3 rounded-lg px-3 py-2.5 font-poppins text-[15px] text-[#3f4f5d] hover:bg-[#f5f5f5] has-[:checked]:bg-[#537895]/10 has-[:checked]:font-semibold has-[:checked]:text-[#537895] has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-[#537895]";
+    "flex cursor-pointer items-center justify-between gap-3 rounded-lg px-3 py-2.5 font-poppins text-[15px] text-[#3f4f5d] hover:bg-[#f5f5f5] has-[:checked]:bg-[#4f7390]/10 has-[:checked]:font-semibold has-[:checked]:text-[#4f7390] has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-[#4f7390]";
 
   return (
     <section
@@ -192,12 +192,12 @@ export default function ProductCatalog() {
             aria-expanded={filtersOpen}
             aria-controls="shop-filters"
             onClick={() => setFiltersOpen((open) => !open)}
-            className="inline-flex h-11 items-center gap-2 rounded-full border border-[#537895] px-5 font-poppins text-[15px] font-semibold text-[#537895] lg:hidden"
+            className="inline-flex h-11 items-center gap-2 rounded-full border border-[#4f7390] px-5 font-poppins text-[15px] font-semibold text-[#4f7390] lg:hidden"
           >
             <SlidersHorizontal className="size-4" aria-hidden="true" />
             Filters
             {activeFilters.length > 0 && (
-              <span className="grid size-5 place-items-center rounded-full bg-[#537895] text-xs text-white">
+              <span className="grid size-5 place-items-center rounded-full bg-[#4f7390] text-xs text-white">
                 {activeFilters.length}
               </span>
             )}
@@ -229,7 +229,7 @@ export default function ProductCatalog() {
                     resetPaging();
                   }}
                   placeholder="Sink, chiller, charbroiler"
-                  className="h-11 w-full rounded-xl border border-[#898989] bg-white pl-10 pr-3 font-poppins text-[15px] text-[#09203f] placeholder:text-[#6b7280] focus:border-[#537895] focus:outline-none focus:ring-2 focus:ring-[#537895]/30"
+                  className="h-11 w-full rounded-xl border border-[#898989] bg-white pl-10 pr-3 font-poppins text-[15px] text-[#09203f] placeholder:text-[#6b7280] focus:border-[#4f7390] focus:outline-none focus:ring-2 focus:ring-[#4f7390]/30"
                 />
               </div>
             </div>
@@ -254,7 +254,7 @@ export default function ProductCatalog() {
                           setCategory(c.id);
                           resetPaging();
                         }}
-                        className="size-4 accent-[#537895]"
+                        className="size-4 accent-[#4f7390]"
                       />
                       {c.label}
                     </span>
@@ -281,7 +281,7 @@ export default function ProductCatalog() {
                           setPriceId(r.id);
                           resetPaging();
                         }}
-                        className="size-4 accent-[#537895]"
+                        className="size-4 accent-[#4f7390]"
                       />
                       {r.label}
                     </span>
@@ -315,7 +315,7 @@ export default function ProductCatalog() {
                   setSort(e.target.value as SortId);
                   resetPaging();
                 }}
-                className="h-11 rounded-xl border border-[#898989] bg-white px-3 font-poppins text-[15px] text-[#09203f] focus:border-[#537895] focus:outline-none focus:ring-2 focus:ring-[#537895]/30"
+                className="h-11 rounded-xl border border-[#898989] bg-white px-3 font-poppins text-[15px] text-[#09203f] focus:border-[#4f7390] focus:outline-none focus:ring-2 focus:ring-[#4f7390]/30"
               >
                 {SORT_OPTIONS.map((o) => (
                   <option key={o.id} value={o.id}>
@@ -341,7 +341,7 @@ export default function ProductCatalog() {
                       resetPaging();
                     }}
                     aria-label={`Remove filter: ${f.label}`}
-                    className="inline-flex items-center gap-2 rounded-full bg-[#537895]/10 py-1.5 pl-4 pr-3 font-poppins text-sm font-medium text-[#537895] hover:bg-[#537895]/20 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#537895]"
+                    className="inline-flex items-center gap-2 rounded-full bg-[#4f7390]/10 py-1.5 pl-4 pr-3 font-poppins text-sm font-medium text-[#4f7390] hover:bg-[#4f7390]/20 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#4f7390]"
                   >
                     {f.label}
                     <X className="size-3.5" aria-hidden="true" />
@@ -352,7 +352,7 @@ export default function ProductCatalog() {
                 <button
                   type="button"
                   onClick={clearAll}
-                  className="font-poppins text-sm font-medium text-[#5f6b76] underline underline-offset-4 hover:text-[#09203f] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#537895]"
+                  className="font-poppins text-sm font-medium text-[#5f6b76] underline underline-offset-4 hover:text-[#09203f] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#4f7390]"
                 >
                   Clear all
                 </button>
@@ -371,7 +371,7 @@ export default function ProductCatalog() {
               <button
                 type="button"
                 onClick={clearAll}
-                className="mt-5 inline-flex h-11 items-center rounded-full bg-[#537895] px-6 font-poppins text-[15px] font-semibold text-white hover:bg-[#466883] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#537895]"
+                className="mt-5 inline-flex h-11 items-center rounded-full bg-[#4f7390] px-6 font-poppins text-[15px] font-semibold text-white hover:bg-[#466883] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#4f7390]"
               >
                 Clear filters
               </button>
@@ -412,7 +412,7 @@ export default function ProductCatalog() {
               <button
                 type="button"
                 onClick={() => setVisibleCount((n) => n + STEP)}
-                className="inline-flex h-12 items-center rounded-full border border-[#537895] px-8 font-montserrat text-base font-semibold text-[#537895] transition-colors duration-200 hover:bg-[#537895] hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#537895]"
+                className="inline-flex h-12 items-center rounded-full border border-[#4f7390] px-8 font-montserrat text-base font-semibold text-[#4f7390] transition-colors duration-200 hover:bg-[#4f7390] hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#4f7390]"
               >
                 Show more products
               </button>

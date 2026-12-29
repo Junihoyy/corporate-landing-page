@@ -297,7 +297,7 @@ export default function Hero() {
       {/* Layer 2: scrim agar teks putih tetap terbaca */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 z-[1] bg-[#16283b]/35 bg-[linear-gradient(90deg,rgba(22,40,59,0.94)_0%,rgba(22,40,59,0.72)_34%,rgba(22,40,59,0.18)_62%,rgba(22,40,59,0)_80%)] lg:bg-transparent"
+        className="pointer-events-none absolute inset-0 z-[1] bg-[#16283b]/55 bg-[linear-gradient(90deg,rgba(22,40,59,0.94)_0%,rgba(22,40,59,0.72)_34%,rgba(22,40,59,0.18)_62%,rgba(22,40,59,0)_80%)] lg:bg-transparent"
       />
 
       {/* Layer 3: hotspot (di atas scrim, mengikuti parallax foto) */}
@@ -338,7 +338,7 @@ export default function Hero() {
 
           <motion.p
             {...fadeUp(0.75, reduce)}
-            className="mt-6 max-w-[460px] font-poppins text-base leading-7 text-white/85"
+            className="mt-6 max-w-[460px] font-poppins text-base leading-7 text-white"
           >
             Multikon Erindotama supplies, installs, and services commercial kitchen
             equipment and custom furniture for restaurants and growing businesses.
@@ -359,7 +359,7 @@ export default function Hero() {
             </Link>
 
             <Link
-              href="/#contact"
+              href="/contact"
               className="inline-flex h-12 items-center rounded-full border border-white/40 px-6 font-poppins text-[15px] font-semibold text-white transition-colors duration-200 hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
             >
               Talk to our team
@@ -368,7 +368,7 @@ export default function Hero() {
 
           <motion.ul
             {...fadeUp(1.05, reduce)}
-            className="mt-10 flex flex-wrap gap-x-6 gap-y-3 border-t border-white/20 pt-6 font-poppins text-sm text-white/90"
+            className="mt-10 flex flex-wrap gap-x-6 gap-y-3 border-t border-white/20 pt-6 font-poppins text-sm text-white"
           >
             {FACTS.map(({ icon: Icon, label }) => (
               <li key={label} className="flex items-center gap-2">

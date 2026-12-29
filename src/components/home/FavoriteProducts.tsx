@@ -149,7 +149,7 @@ export default function FavoriteProducts() {
           <div className="flex max-w-[801px] flex-col gap-1">
             <motion.p
               variants={item}
-              className="flex items-center gap-3 font-inter text-base font-semibold text-[#537895] sm:text-[20px]"
+              className="flex items-center gap-3 font-inter text-base font-semibold text-[#4f7390] sm:text-[20px]"
             >
               <span aria-hidden="true" className="h-[2px] w-8 bg-[#f4a261]" />
               Favorite Products
@@ -160,13 +160,13 @@ export default function FavoriteProducts() {
               className="font-poppins text-[32px] font-bold leading-[1.2] sm:text-[40px] lg:text-[48px]"
             >
               <span className="-mb-[0.1em] block overflow-hidden pb-[0.1em]">
-                <motion.span variants={line} className="block text-[#537895]">
+                <motion.span variants={line} className="block text-[#4f7390]">
                   Complete Your Professional Kitchen
                 </motion.span>
               </span>
               <span className="-mb-[0.1em] block overflow-hidden pb-[0.1em]">
                 <motion.span variants={line} className="block">
-                  <span className="text-[#537895]">with </span>
+                  <span className="text-[#4f7390]">with </span>
                   <span className="text-[#dd6f1f]">Our Products</span>
                 </motion.span>
               </span>
@@ -204,7 +204,7 @@ export default function FavoriteProducts() {
                           ? `Remove ${product.name} from favorites`
                           : `Add ${product.name} to favorites`
                       }
-                      className="absolute right-3 top-3 z-10 grid size-9 place-items-center rounded-full bg-white/85 shadow-sm transition-colors hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#537895]"
+                      className="absolute right-3 top-3 z-10 grid size-9 place-items-center rounded-full bg-white/85 shadow-sm transition-colors hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#4f7390]"
                     >
                       <motion.span
                         key={String(isLiked)}
@@ -220,7 +220,7 @@ export default function FavoriteProducts() {
                           className={`size-[18px] ${
                             isLiked
                               ? "fill-[#d6334a] text-[#d6334a]"
-                              : "text-[#537895]"
+                              : "text-[#4f7390]"
                           }`}
                         />
                       </motion.span>
@@ -249,11 +249,11 @@ export default function FavoriteProducts() {
                     <h3 className="font-poppins text-[18px] font-semibold leading-snug text-[#09203f]">
                       {product.name}
                     </h3>
-                    <p className="font-poppins text-[20px] font-semibold text-[#537895]">
+                    <p className="font-poppins text-[20px] font-semibold text-[#4f7390]">
                       {formatRupiah(product.price)}
                     </p>
                     <Link
-                      href="/#contact"
+                      href="/contact"
                       className="mt-1 inline-flex w-fit items-center gap-1.5 font-poppins text-sm font-semibold text-[#b45a1b] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#b45a1b]"
                     >
                       Request a quote

@@ -37,8 +37,8 @@ const SUBJECT_OPTIONS = [
 ];
 
 const fieldClass = (error?: string) =>
-  `w-full rounded-2xl border bg-white px-[18px] font-inter text-base font-medium text-[#09203f] placeholder:text-[#626363] transition-colors focus:outline-none focus:ring-2 focus:ring-[#537895]/30 ${
-    error ? "border-red-600" : "border-[#898989] focus:border-[#537895]"
+  `w-full rounded-2xl border bg-white px-[18px] font-inter text-base font-medium text-[#09203f] placeholder:text-[#626363] transition-colors focus:outline-none focus:ring-2 focus:ring-[#4f7390]/30 ${
+    error ? "border-red-600" : "border-[#898989] focus:border-[#4f7390]"
   }`;
 
 interface FieldProps {
@@ -175,7 +175,7 @@ export default function ContactForm() {
             initial={reduce ? false : { scale: 0 }}
             animate={{ scale: 1 }}
             transition={{ type: "spring", stiffness: 260, damping: 16, delay: 0.15 }}
-            className="grid size-16 place-items-center rounded-full bg-[#537895] text-white"
+            className="grid size-16 place-items-center rounded-full bg-[#4f7390] text-white"
           >
             <Check className="size-8" aria-hidden="true" />
           </motion.span>
@@ -188,7 +188,7 @@ export default function ContactForm() {
           <button
             type="button"
             onClick={() => setStatus("idle")}
-            className="mt-6 font-poppins text-sm font-semibold text-[#537895] underline underline-offset-4 hover:text-[#466883] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#537895]"
+            className="mt-6 font-poppins text-sm font-semibold text-[#4f7390] underline underline-offset-4 hover:text-[#466883] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#4f7390]"
           >
             Send another message
           </button>
@@ -257,10 +257,10 @@ export default function ContactForm() {
                       type="button"
                       aria-pressed={pressed}
                       onClick={() => setField("subject", pressed ? "" : option)}
-                      className={`rounded-full border px-4 py-2 font-poppins text-sm font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#537895] ${
+                      className={`rounded-full border px-4 py-2 font-poppins text-sm font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#4f7390] ${
                         pressed
-                          ? "border-[#537895] bg-[#537895] text-white"
-                          : "border-[#898989] bg-white text-[#09203f] hover:border-[#537895]"
+                          ? "border-[#4f7390] bg-[#4f7390] text-white"
+                          : "border-[#898989] bg-white text-[#09203f] hover:border-[#4f7390]"
                       }`}
                     >
                       {option}
@@ -316,7 +316,7 @@ export default function ContactForm() {
             <button
               type="submit"
               disabled={status === "sending"}
-              className="inline-flex h-[55px] min-w-[200px] items-center justify-center gap-2 rounded-full bg-[#f4a261] px-8 font-montserrat text-[17px] font-semibold text-[#16283b] transition-colors hover:bg-[#f7b27a] disabled:opacity-70 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#537895]"
+              className="inline-flex h-[55px] min-w-[200px] items-center justify-center gap-2 rounded-full bg-[#f4a261] px-8 font-montserrat text-[17px] font-semibold text-[#16283b] transition-colors hover:bg-[#f7b27a] disabled:opacity-70 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#4f7390]"
             >
               {status === "sending" ? (
                 <>

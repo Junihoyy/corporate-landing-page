@@ -104,7 +104,7 @@ export default function OurServices() {
         >
           <motion.p
             variants={item}
-            className="flex items-center gap-[10px] font-inter text-base font-semibold text-[#537895] sm:text-[20px]"
+            className="flex items-center gap-[10px] font-inter text-base font-semibold text-[#4f7390] sm:text-[20px]"
           >
             <span aria-hidden="true" className="h-[2px] w-7 bg-[#f4a261]" />
             Our Services
@@ -120,7 +120,7 @@ export default function OurServices() {
               </motion.span>
             </span>
             <span className="-mb-[0.1em] block overflow-hidden pb-[0.1em]">
-              <motion.span variants={line} className="block text-[#537895]">
+              <motion.span variants={line} className="block text-[#4f7390]">
                 service you can trust
               </motion.span>
             </span>
@@ -153,7 +153,7 @@ export default function OurServices() {
               >
                 <Link
                   href={`/services#${service.id}`}
-                  className="group block h-full focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#537895]"
+                  className="group block h-full focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#4f7390]"
                 >
                   <div className="relative flex h-full min-h-[440px] flex-col transition-transform duration-300 group-hover:-translate-y-1.5 motion-reduce:transition-none motion-reduce:group-hover:translate-y-0">
                     {/* Badan kartu putih, dimulai 20px di bawah atas */}
@@ -176,14 +176,14 @@ export default function OurServices() {
                     {/* Lencana ikon yang menumpuk foto dan kartu */}
                     <div
                       aria-hidden="true"
-                      className="absolute left-5 top-[164px] z-20 grid size-[72px] place-items-center rounded-full bg-[#537895] text-white ring-[5px] ring-white transition-colors duration-300 group-hover:bg-[#f4a261] group-hover:text-[#16283b]"
+                      className="absolute left-5 top-[164px] z-20 grid size-[72px] place-items-center rounded-full bg-[#4f7390] text-white ring-[5px] ring-white transition-colors duration-300 group-hover:bg-[#f4a261] group-hover:text-[#16283b]"
                     >
                       <Icon className="size-8 transition-transform duration-300 group-hover:scale-110 motion-reduce:transition-none" />
                     </div>
 
                     {/* Teks */}
                     <div className="relative z-10 flex flex-1 flex-col px-[22px] pb-6 pt-[56px]">
-                      <h3 className="font-poppins text-[22px] font-bold leading-[1.3] text-[#537895]">
+                      <h3 className="font-poppins text-[22px] font-bold leading-[1.3] text-[#4f7390]">
                         {service.title}
                       </h3>
                       <p className="mt-2 font-poppins text-[14px] leading-6 text-[#5f6b76]">

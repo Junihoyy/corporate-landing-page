@@ -89,7 +89,7 @@ export default function TeamSection() {
         >
           <motion.p
             variants={item}
-            className="flex items-center gap-3 font-inter text-base font-semibold text-[#537895] sm:text-[20px]"
+            className="flex items-center gap-3 font-inter text-base font-semibold text-[#4f7390] sm:text-[20px]"
           >
             <span aria-hidden="true" className="h-[2px] w-8 bg-[#f4a261]" />
             Our Team
@@ -97,7 +97,7 @@ export default function TeamSection() {
           <motion.h2
             variants={item}
             id="team-heading"
-            className="mt-2 font-poppins text-[30px] font-bold leading-[1.2] text-[#537895] sm:text-[38px] lg:text-[44px]"
+            className="mt-2 font-poppins text-[30px] font-bold leading-[1.2] text-[#4f7390] sm:text-[38px] lg:text-[44px]"
           >
             Meet the people behind the company
           </motion.h2>
@@ -123,10 +123,10 @@ export default function TeamSection() {
                   />
                 </div>
                 <div className="flex flex-1 flex-col p-5">
-                  <p className="font-poppins text-sm font-semibold text-[#c25d17]">
+                  <p className="font-poppins text-sm font-semibold text-[#b45a1b]">
                     {member.role}
                   </p>
-                  <h3 className="mt-1 font-poppins text-[20px] font-bold leading-snug text-[#537895]">
+                  <h3 className="mt-1 font-poppins text-[20px] font-bold leading-snug text-[#4f7390]">
                     {member.name}
                   </h3>
                   <p className="mt-2 font-poppins text-[15px] leading-7 text-[#3f4f5d]">

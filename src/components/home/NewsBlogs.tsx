@@ -48,7 +48,7 @@ const POSTS: BlogPost[] = [
     title: "Five Questions to Ask Before Designing a Commercial Kitchen Layout",
     excerpt:
       "From workflow to ventilation, the decisions that shape how smoothly your team cooks and serves.",
-    image: "/images/home/project-hotel-kitchen.png",
+    image: "/images/home/blogs-thumb-2.png",
     imageAlt: "Commercial kitchen with stainless steel work stations",
     href: "/news/commercial-kitchen-layout",
     featured: false,
@@ -61,7 +61,7 @@ const POSTS: BlogPost[] = [
     title: "When to Service Your Kitchen Equipment: A Simple Checklist",
     excerpt:
       "The warning signs to watch for and the maintenance schedule that keeps refrigeration and cooking lines running.",
-    image: "/images/home/project-bumn-installation.png",
+    image: "/images/home/blogs-thumb-3.png",
     imageAlt: "Technician checking commercial kitchen equipment",
     href: "/news/equipment-service-checklist",
     featured: false,
@@ -111,7 +111,7 @@ export default function NewsBlogs() {
           <div className="flex max-w-[751px] flex-col gap-1">
             <motion.p
               variants={item}
-              className="flex items-center gap-3 font-inter text-base font-semibold text-[#537895] sm:text-[20px]"
+              className="flex items-center gap-3 font-inter text-base font-semibold text-[#4f7390] sm:text-[20px]"
             >
               <span aria-hidden="true" className="h-[2px] w-8 bg-[#f4a261]" />
               News &amp; Blogs
@@ -122,7 +122,7 @@ export default function NewsBlogs() {
               className="font-poppins text-[32px] font-bold leading-[1.2] sm:text-[40px] lg:text-[48px]"
             >
               <span className="-mb-[0.1em] block overflow-hidden pb-[0.1em]">
-                <motion.span variants={line} className="block text-[#537895]">
+                <motion.span variants={line} className="block text-[#4f7390]">
                   Our Latest
                 </motion.span>
               </span>
@@ -165,7 +165,7 @@ export default function NewsBlogs() {
                       className="object-cover transition-transform duration-[900ms] ease-out group-hover:scale-[1.06] motion-reduce:transition-none"
                     />
                   </div>
-                  <span className="absolute -bottom-[18px] -left-[11px] z-10 inline-flex items-center rounded-r-[18px] bg-[#537895] px-6 py-2.5 font-poppins text-base font-semibold text-white">
+                  <span className="absolute -bottom-[18px] -left-[11px] z-10 inline-flex items-center rounded-r-[18px] bg-[#4f7390] px-6 py-2.5 font-poppins text-base font-semibold text-white">
                     {post.category}
                     <span
                       aria-hidden="true"
@@ -180,7 +180,7 @@ export default function NewsBlogs() {
                     post.featured ? "border-[#f4a261]" : "border-black/15"
                   }`}
                 >
-                  <div className="flex flex-wrap items-center gap-x-4 gap-y-1 font-poppins text-sm font-medium text-[#537895]">
+                  <div className="flex flex-wrap items-center gap-x-4 gap-y-1 font-poppins text-sm font-medium text-[#4f7390]">
                     <span className="inline-flex items-center gap-1.5">
                       <CalendarDays className="size-4" aria-hidden="true" />
                       <time dateTime={post.date}>{formatDate(post.date)}</time>
@@ -191,7 +191,7 @@ export default function NewsBlogs() {
                     </span>
                   </div>
 
-                  <h3 className="font-poppins text-[22px] font-bold leading-snug text-[#537895] sm:text-[24px]">
+                  <h3 className="font-poppins text-[22px] font-bold leading-snug text-[#4f7390] sm:text-[24px]">
                     {post.title}
                   </h3>
 
@@ -202,8 +202,8 @@ export default function NewsBlogs() {
                   {/* Tautan ini diperluas ke seluruh kartu lewat ::after */}
                   <a
                     href={post.href}
-                    className={`mt-auto inline-flex w-fit items-center gap-3 pt-2 font-poppins text-base font-semibold underline underline-offset-4 after:absolute after:inset-0 after:content-[''] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#537895] ${
-                      post.featured ? "text-[#b45a1b]" : "text-[#537895]"
+                    className={`mt-auto inline-flex w-fit items-center gap-3 pt-2 font-poppins text-base font-semibold underline underline-offset-4 after:absolute after:inset-0 after:content-[''] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#4f7390] ${
+                      post.featured ? "text-[#b45a1b]" : "text-[#4f7390]"
                     }`}
                   >
                     Read more

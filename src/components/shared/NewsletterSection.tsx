@@ -77,7 +77,7 @@ export default function NewsletterSection() {
           <div>
             <motion.p
               variants={item}
-              className="flex items-center gap-3 font-inter text-base font-semibold text-[#537895] sm:text-[20px]"
+              className="flex items-center gap-3 font-inter text-base font-semibold text-[#4f7390] sm:text-[20px]"
             >
               <span aria-hidden="true" className="h-[2px] w-8 bg-[#f4a261]" />
               Our Newsletter
@@ -88,7 +88,7 @@ export default function NewsletterSection() {
               className="mt-2 font-poppins text-[28px] font-bold leading-[1.2] sm:text-[36px] lg:text-[40px]"
             >
               <span className="-mb-[0.1em] block overflow-hidden pb-[0.1em]">
-                <motion.span variants={line} className="block text-[#537895]">
+                <motion.span variants={line} className="block text-[#4f7390]">
                   Join Our Newsletter
                 </motion.span>
               </span>
@@ -137,16 +137,16 @@ export default function NewsletterSection() {
                 placeholder="name@company.com"
                 aria-invalid={status === "error"}
                 aria-describedby="newsletter-status"
-                className={`h-14 w-full flex-1 rounded-xl border bg-white px-4 font-poppins text-base text-[#09203f] placeholder:text-[#6b7280] focus:outline-none focus:ring-2 focus:ring-[#537895]/30 ${
+                className={`h-14 w-full flex-1 rounded-xl border bg-white px-4 font-poppins text-base text-[#09203f] placeholder:text-[#6b7280] focus:outline-none focus:ring-2 focus:ring-[#4f7390]/30 ${
                   status === "error"
                     ? "border-red-600"
-                    : "border-[#898989] focus:border-[#537895]"
+                    : "border-[#898989] focus:border-[#4f7390]"
                 }`}
               />
               <button
                 type="submit"
                 disabled={status === "sending"}
-                className="h-14 shrink-0 rounded-xl bg-[#537895] px-8 font-montserrat text-base font-semibold text-white transition-colors duration-200 hover:bg-[#466883] disabled:opacity-70 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#537895]"
+                className="h-14 shrink-0 rounded-xl bg-[#4f7390] px-8 font-montserrat text-base font-semibold text-white transition-colors duration-200 hover:bg-[#466883] disabled:opacity-70 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#4f7390]"
               >
                 {status === "sending" ? "Sending..." : "Subscribe"}
               </button>

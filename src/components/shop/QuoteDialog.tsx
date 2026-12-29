@@ -76,7 +76,7 @@ export default function QuoteDialog({
             type="button"
             onClick={onClose}
             aria-label="Close quote list"
-            className="grid size-10 shrink-0 place-items-center rounded-full bg-[#f5f5f5] text-[#09203f] transition-colors hover:bg-[#e5e5e5] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#537895]"
+            className="grid size-10 shrink-0 place-items-center rounded-full bg-[#f5f5f5] text-[#09203f] transition-colors hover:bg-[#e5e5e5] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#4f7390]"
           >
             <X className="size-5" aria-hidden="true" />
           </button>
@@ -96,7 +96,7 @@ export default function QuoteDialog({
                 <p className="font-poppins text-sm text-[#5f6b76]">
                   {line.product.variantLabel}: {line.variant.label}
                 </p>
-                <p className="mt-1 font-poppins text-sm font-semibold text-[#537895]">
+                <p className="mt-1 font-poppins text-sm font-semibold text-[#4f7390]">
                   {formatRupiah(line.variant.price * line.qty)}
                 </p>
               </div>
@@ -106,7 +106,7 @@ export default function QuoteDialog({
                   type="button"
                   onClick={() => onChangeQty(line.key, -1)}
                   aria-label={`Decrease quantity of ${line.product.name}`}
-                  className="grid size-9 place-items-center rounded-full border border-[#d9d9d9] text-[#09203f] hover:border-[#537895] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#537895]"
+                  className="grid size-9 place-items-center rounded-full border border-[#d9d9d9] text-[#09203f] hover:border-[#4f7390] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#4f7390]"
                 >
                   <Minus className="size-4" aria-hidden="true" />
                 </button>
@@ -120,7 +120,7 @@ export default function QuoteDialog({
                   type="button"
                   onClick={() => onChangeQty(line.key, 1)}
                   aria-label={`Increase quantity of ${line.product.name}`}
-                  className="grid size-9 place-items-center rounded-full border border-[#d9d9d9] text-[#09203f] hover:border-[#537895] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#537895]"
+                  className="grid size-9 place-items-center rounded-full border border-[#d9d9d9] text-[#09203f] hover:border-[#4f7390] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#4f7390]"
                 >
                   <Plus className="size-4" aria-hidden="true" />
                 </button>
@@ -128,7 +128,7 @@ export default function QuoteDialog({
                   type="button"
                   onClick={() => onRemove(line.key)}
                   aria-label={`Remove ${line.product.name}`}
-                  className="ml-1 grid size-9 place-items-center rounded-full text-[#5f6b76] hover:bg-[#f5f5f5] hover:text-[#b91c1c] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#537895]"
+                  className="ml-1 grid size-9 place-items-center rounded-full text-[#5f6b76] hover:bg-[#f5f5f5] hover:text-[#b91c1c] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#4f7390]"
                 >
                   <Trash2 className="size-4" aria-hidden="true" />
                 </button>
@@ -153,7 +153,7 @@ export default function QuoteDialog({
             href={whatsappHref}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex h-12 flex-1 items-center justify-center gap-2 rounded-full bg-[#537895] font-poppins text-[15px] font-semibold text-white transition-colors hover:bg-[#466883] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#537895]"
+            className="inline-flex h-12 flex-1 items-center justify-center gap-2 rounded-full bg-[#4f7390] font-poppins text-[15px] font-semibold text-white transition-colors hover:bg-[#466883] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#4f7390]"
           >
             <MessageCircle className="size-4" aria-hidden="true" />
             Send via WhatsApp
@@ -161,7 +161,7 @@ export default function QuoteDialog({
           </a>
           <a
             href={mailHref}
-            className="inline-flex h-12 flex-1 items-center justify-center gap-2 rounded-full border border-[#537895] font-poppins text-[15px] font-semibold text-[#537895] transition-colors hover:bg-[#537895] hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#537895]"
+            className="inline-flex h-12 flex-1 items-center justify-center gap-2 rounded-full border border-[#4f7390] font-poppins text-[15px] font-semibold text-[#4f7390] transition-colors hover:bg-[#4f7390] hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#4f7390]"
           >
             <Mail className="size-4" aria-hidden="true" />
             Send by email
@@ -171,7 +171,7 @@ export default function QuoteDialog({
         <button
           type="button"
           onClick={onClear}
-          className="mt-4 font-poppins text-sm font-medium text-[#5f6b76] underline underline-offset-4 hover:text-[#09203f] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#537895]"
+          className="mt-4 font-poppins text-sm font-medium text-[#5f6b76] underline underline-offset-4 hover:text-[#09203f] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#4f7390]"
         >
           Clear list
         </button>

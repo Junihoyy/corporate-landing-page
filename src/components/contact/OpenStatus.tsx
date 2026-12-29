@@ -10,7 +10,7 @@ export default function OpenStatus({ className = "" }: { className?: string }) {
 
   return (
     <span
-      className={`inline-flex items-center gap-2 rounded-full bg-[#537895]/10 px-3 py-1 font-poppins text-xs font-semibold text-[#537895] ${className}`}
+      className={`inline-flex items-center gap-2 rounded-full bg-[#4f7390]/10 px-3 py-1 font-poppins text-xs font-semibold text-[#4f7390] ${className}`}
     >
       <span
         aria-hidden="true"

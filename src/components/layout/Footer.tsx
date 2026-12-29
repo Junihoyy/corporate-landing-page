@@ -78,7 +78,7 @@ export default function Footer() {
   };
 
   return (
-    <footer className="w-full bg-[#537895] text-white">
+    <footer className="w-full bg-[#4f7390] text-white">
       <div className="mx-auto w-full max-w-[1440px] px-6 sm:px-12 lg:px-[70px]">
         {/* Ajakan */}
         <div className="flex flex-col gap-6 border-b border-white/25 py-12 sm:flex-row sm:items-center sm:justify-between lg:py-14">
@@ -91,7 +91,7 @@ export default function Footer() {
             </p>
           </div>
           <Link
-            href="/#contact"
+            href="/contact"
             className="inline-flex h-12 w-fit shrink-0 items-center rounded-full bg-[#f4a261] px-8 font-montserrat text-base font-semibold text-[#16283b] transition-colors duration-200 hover:bg-[#f7b27a] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
           >
             Contact us
@@ -221,7 +221,7 @@ export default function Footer() {
                   type="submit"
                   disabled={status === "sending"}
                   aria-label="Send email address"
-                  className="grid size-9 shrink-0 place-items-center rounded-lg bg-[#f4a261] text-[#16283b] transition-colors duration-200 hover:bg-[#f7b27a] disabled:opacity-70 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#537895]"
+                  className="grid size-9 shrink-0 place-items-center rounded-lg bg-[#f4a261] text-[#16283b] transition-colors duration-200 hover:bg-[#f7b27a] disabled:opacity-70 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#4f7390]"
                 >
                   <ArrowRight className="size-4" aria-hidden="true" />
                 </button>

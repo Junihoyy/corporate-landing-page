@@ -160,7 +160,7 @@ export default function ProjectGallerySection() {
         >
           <motion.p
             variants={item}
-            className="flex items-center gap-3 font-inter text-base font-semibold text-[#537895] sm:text-[20px]"
+            className="flex items-center gap-3 font-inter text-base font-semibold text-[#4f7390] sm:text-[20px]"
           >
             <span aria-hidden="true" className="h-[2px] w-8 bg-[#f4a261]" />
             Project Gallery
@@ -168,7 +168,7 @@ export default function ProjectGallerySection() {
           <motion.h2
             variants={item}
             id="projects-gallery-heading"
-            className="mt-2 font-poppins text-[30px] font-bold leading-[1.2] text-[#537895] sm:text-[38px] lg:text-[44px]"
+            className="mt-2 font-poppins text-[30px] font-bold leading-[1.2] text-[#4f7390] sm:text-[38px] lg:text-[44px]"
           >
             Built for the way you work
           </motion.h2>
@@ -195,10 +195,10 @@ export default function ProjectGallerySection() {
                 type="button"
                 aria-pressed={selected}
                 onClick={() => selectFilter(filter)}
-                className={`min-h-11 rounded-full border px-5 font-poppins text-[15px] font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#537895] ${
+                className={`min-h-11 rounded-full border px-5 font-poppins text-[15px] font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#4f7390] ${
                   selected
-                    ? "border-[#537895] bg-[#537895] text-white"
-                    : "border-[#d9d9d9] bg-white text-[#537895] hover:border-[#537895]"
+                    ? "border-[#4f7390] bg-[#4f7390] text-white"
+                    : "border-[#d9d9d9] bg-white text-[#4f7390] hover:border-[#4f7390]"
                 }`}
               >
                 {filter === "All" ? "All projects" : filter}
@@ -240,7 +240,7 @@ export default function ProjectGallerySection() {
                   </div>
 
                   <div className="p-6 sm:p-7">
-                    <div className="flex flex-wrap items-center gap-x-5 gap-y-1 font-poppins text-[13px] font-medium text-[#537895]">
+                    <div className="flex flex-wrap items-center gap-x-5 gap-y-1 font-poppins text-[13px] font-medium text-[#4f7390]">
                       <span className="inline-flex items-center gap-1.5">
                         <CalendarDays className="size-4" aria-hidden="true" />
                         {project.year}
@@ -276,7 +276,7 @@ export default function ProjectGallerySection() {
               type="button"
               aria-expanded={expanded}
               onClick={() => setExpanded((current) => !current)}
-              className="inline-flex h-12 items-center rounded-full border border-[#537895] px-8 font-montserrat text-base font-semibold text-[#537895] transition-colors duration-200 hover:bg-[#537895] hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#537895]"
+              className="inline-flex h-12 items-center rounded-full border border-[#4f7390] px-8 font-montserrat text-base font-semibold text-[#4f7390] transition-colors duration-200 hover:bg-[#4f7390] hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#4f7390]"
             >
               {expanded ? "Show fewer projects" : "Show more projects"}
             </button>

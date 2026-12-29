@@ -59,7 +59,7 @@ export default function WatchVideoSection() {
         >
           <motion.p
             variants={item}
-            className="flex items-center gap-3 font-inter text-base font-semibold text-[#537895] sm:text-[20px]"
+            className="flex items-center gap-3 font-inter text-base font-semibold text-[#4f7390] sm:text-[20px]"
           >
             <span aria-hidden="true" className="h-[2px] w-8 bg-[#f4a261]" />
             {VIDEO_SRC ? "Watch the Video" : "Our Work"}
@@ -67,7 +67,7 @@ export default function WatchVideoSection() {
           <motion.h2
             variants={item}
             id="watch-video-heading"
-            className="mt-2 font-poppins text-[30px] font-bold leading-[1.2] text-[#537895] sm:text-[38px] lg:text-[44px]"
+            className="mt-2 font-poppins text-[30px] font-bold leading-[1.2] text-[#4f7390] sm:text-[38px] lg:text-[44px]"
           >
             Discover how we bring quality to every kitchen
           </motion.h2>
@@ -99,7 +99,7 @@ export default function WatchVideoSection() {
                 onClick={openDialog}
                 aria-haspopup="dialog"
                 aria-label={`Play ${VIDEO_TITLE.toLowerCase()}`}
-                className="absolute left-1/2 top-1/2 grid size-20 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full bg-white text-[#537895] shadow-lg transition-transform duration-200 hover:scale-105 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white motion-reduce:transition-none sm:size-24"
+                className="absolute left-1/2 top-1/2 grid size-20 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full bg-white text-[#4f7390] shadow-lg transition-transform duration-200 hover:scale-105 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white motion-reduce:transition-none sm:size-24"
               >
                 <Play className="size-8 translate-x-0.5 fill-current sm:size-10" aria-hidden="true" />
               </button>

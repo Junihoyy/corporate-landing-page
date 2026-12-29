@@ -65,10 +65,10 @@ export default function ServicesListSection() {
                 }}
                 href={`#${service.id}`}
                 aria-current={isActive ? "location" : undefined}
-                className={`shrink-0 rounded-full border px-4 py-2 font-poppins text-sm font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#537895] ${
+                className={`shrink-0 rounded-full border px-4 py-2 font-poppins text-sm font-medium transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#4f7390] ${
                   isActive
-                    ? "border-[#537895] bg-[#537895] text-white"
-                    : "border-[#d9d9d9] bg-white text-[#3f4f5d] hover:border-[#537895]"
+                    ? "border-[#4f7390] bg-[#4f7390] text-white"
+                    : "border-[#d9d9d9] bg-white text-[#3f4f5d] hover:border-[#4f7390]"
                 }`}
               >
                 {service.shortTitle}
@@ -84,7 +84,7 @@ export default function ServicesListSection() {
           aria-label="Services"
           className="hidden lg:sticky lg:top-24 lg:block lg:self-start"
         >
-          <p className="font-poppins text-sm font-semibold text-[#537895]">
+          <p className="font-poppins text-sm font-semibold text-[#4f7390]">
             On this page
           </p>
           <ul className="mt-4 flex flex-col border-l border-[#d9d9d9]">
@@ -95,10 +95,10 @@ export default function ServicesListSection() {
                   <a
                     href={`#${service.id}`}
                     aria-current={isActive ? "location" : undefined}
-                    className={`-ml-px block border-l-2 py-2.5 pl-4 font-poppins text-[15px] transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#537895] ${
+                    className={`-ml-px block border-l-2 py-2.5 pl-4 font-poppins text-[15px] transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#4f7390] ${
                       isActive
-                        ? "border-[#537895] font-semibold text-[#537895]"
-                        : "border-transparent text-[#3f4f5d] hover:text-[#537895]"
+                        ? "border-[#4f7390] font-semibold text-[#4f7390]"
+                        : "border-transparent text-[#3f4f5d] hover:text-[#4f7390]"
                     }`}
                   >
                     {service.shortTitle}
@@ -127,7 +127,7 @@ export default function ServicesListSection() {
             >
               <div>
                 <div className="flex items-start gap-4">
-                  <span className="grid size-14 shrink-0 place-items-center rounded-xl bg-[#537895] text-white">
+                  <span className="grid size-14 shrink-0 place-items-center rounded-xl bg-[#4f7390] text-white">
                     <ServiceIcon name={service.iconName} className="size-7" />
                   </span>
                   <div>
@@ -148,7 +148,7 @@ export default function ServicesListSection() {
                     >
                       <span
                         aria-hidden="true"
-                        className="mt-0.5 grid size-5 shrink-0 place-items-center rounded-full bg-[#537895]/10 text-[#537895]"
+                        className="mt-0.5 grid size-5 shrink-0 place-items-center rounded-full bg-[#4f7390]/10 text-[#4f7390]"
                       >
                         <Check className="size-3" strokeWidth={3} />
                       </span>
@@ -159,8 +159,8 @@ export default function ServicesListSection() {
 
                 <div className="mt-6 border-t border-[#e5e5e5] pt-5">
                   <Link
-                    href="/#contact"
-                    className="group inline-flex items-center gap-2 font-poppins text-[15px] font-semibold text-[#537895] underline-offset-4 hover:underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#537895]"
+                    href="/contact"
+                    className="group inline-flex items-center gap-2 font-poppins text-[15px] font-semibold text-[#4f7390] underline-offset-4 hover:underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#4f7390]"
                   >
                     Ask our team about this service
                     <ArrowRight

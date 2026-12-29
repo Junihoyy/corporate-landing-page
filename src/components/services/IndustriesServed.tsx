@@ -83,7 +83,7 @@ export default function IndustriesServed() {
         >
           <motion.p
             variants={item}
-            className="flex items-center gap-3 font-inter text-base font-semibold text-[#537895] sm:text-[20px]"
+            className="flex items-center gap-3 font-inter text-base font-semibold text-[#4f7390] sm:text-[20px]"
           >
             <span aria-hidden="true" className="h-[2px] w-8 bg-[#f4a261]" />
             Who We Serve
@@ -91,7 +91,7 @@ export default function IndustriesServed() {
           <motion.h2
             variants={item}
             id="industries-heading"
-            className="mt-2 font-poppins text-[30px] font-bold leading-[1.2] text-[#537895] sm:text-[38px] lg:text-[44px]"
+            className="mt-2 font-poppins text-[30px] font-bold leading-[1.2] text-[#4f7390] sm:text-[38px] lg:text-[44px]"
           >
             Equipment and service for every kind of kitchen
           </motion.h2>
@@ -115,9 +115,9 @@ export default function IndustriesServed() {
             <motion.li
               key={name}
               variants={item}
-              className="flex items-start gap-4 rounded-2xl border border-[#d9d9d9] bg-white p-6 transition-colors duration-200 hover:border-[#537895]"
+              className="flex items-start gap-4 rounded-2xl border border-[#d9d9d9] bg-white p-6 transition-colors duration-200 hover:border-[#4f7390]"
             >
-              <span className="grid size-12 shrink-0 place-items-center rounded-xl bg-[#537895]/10 text-[#537895]">
+              <span className="grid size-12 shrink-0 place-items-center rounded-xl bg-[#4f7390]/10 text-[#4f7390]">
                 <Icon className="size-6" aria-hidden="true" />
               </span>
               <div>

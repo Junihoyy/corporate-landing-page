@@ -1,8 +1,10 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono, Inter, Montserrat, Poppins } from "next/font/google";
-import TopBar from "@/components/layout/TopBar";
-import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
+import Navbar from "@/components/layout/Navbar";
+import SkipLink from "@/components/layout/SkipLink";
+import TopBar from "@/components/layout/TopBar";
+import { SITE_URL } from "@/data/company";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -34,6 +36,7 @@ const montserrat = Montserrat({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title: "Multikon Erindotama | Complete Solution For Kitchen and Furniture Needs",
   description:
     "One place for all your business needs kitchen, property, to custom equipment.",
@@ -46,9 +49,12 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${geistSans.variable} ${geistMono.variable} ${poppins.variable} ${inter.variable} ${montserrat.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
+        <SkipLink />
         <TopBar />
         <Navbar />
-        <main className="flex-1">{children}</main>
+        <main id="main-content" className="flex-1">
+          {children}
+        </main>
         <Footer />
       </body>
     </html>

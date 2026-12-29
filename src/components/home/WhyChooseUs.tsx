@@ -120,7 +120,7 @@ export default function WhyChooseUs() {
           <div className="flex max-w-[644px] flex-col gap-1">
             <motion.p
               variants={item}
-              className="flex items-center gap-3 font-inter text-base font-semibold text-[#537895] sm:text-[20px]"
+              className="flex items-center gap-3 font-inter text-base font-semibold text-[#4f7390] sm:text-[20px]"
             >
               <span aria-hidden="true" className="h-[2px] w-8 bg-[#f4a261]" />
               Why Choose Us
@@ -131,7 +131,7 @@ export default function WhyChooseUs() {
               className="font-poppins text-[32px] font-bold leading-[1.2] sm:text-[40px] lg:text-[48px]"
             >
               <span className="-mb-[0.1em] block overflow-hidden pb-[0.1em]">
-                <motion.span variants={line} className="block text-[#537895]">
+                <motion.span variants={line} className="block text-[#4f7390]">
                   Trusted Choice
                 </motion.span>
               </span>
@@ -194,7 +194,7 @@ export default function WhyChooseUs() {
           </motion.div>
 
           {/* Daftar keunggulan */}
-          <ul className="relative flex flex-col rounded-[24px] bg-[#537895] p-3 sm:p-5 lg:h-[568px]">
+          <ul className="relative flex flex-col rounded-[24px] bg-[#4f7390] p-3 sm:p-5 lg:h-[568px]">
             {FEATURES.map((feature, index) => {
               const Icon = feature.icon;
               const isActive = active === index;
@@ -229,7 +229,7 @@ export default function WhyChooseUs() {
                       <h3 className="font-poppins text-xl font-bold sm:text-[24px]">
                         {feature.title}
                       </h3>
-                      <p className="mt-1 max-w-[411px] font-poppins text-sm leading-6 text-white/90 sm:text-[15px]">
+                      <p className="mt-1 max-w-[411px] font-poppins text-sm leading-6 text-white sm:text-[15px]">
                         {feature.description}
                       </p>
                     </div>
